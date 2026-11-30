@@ -2,7 +2,7 @@
 
 **Fundación Ecopiensa Evolution — Cartilla de proyectos y financiación**
 
-Versión 1.0 · 30 de noviembre de 2026 · 30 fichas, 8 líneas y 36 fuentes de referencia.
+Versión 1.1 · 30 de noviembre de 2026 · 30 fichas, 8 líneas y 36 fuentes de referencia.
 
 [Inicio HTML](index.html) · [Plan operativo](plan.html) · [Directorio de fondos](fondos.html) · [Datos JSON](data/portafolio.json) · [Plantilla de expediente](plantillas/ficha-financiacion.md)
 
@@ -69,3 +69,7 @@ Sitio estático listo para servir desde la raíz, sin compilación. Para habilit
 ## Inventario de alcance
 
 Repositorios de terceros, proyectos comerciales independientes y desarrollos financieros especulativos no se presentan como proyectos institucionales financiables sin validar su titularidad y pertinencia. La línea de vías, rescate y conectividad incluye ideas pendientes de evidencia. No se publican fuentes privadas ni datos sensibles.
+
+
+## Actualización visual 1.1
+Portada agrupada por ocho líneas, navegación directa, buscador, filtros, imágenes de repositorios institucionales con respaldo SVG, 30 fichas con impresión y página de créditos. Ver [sitio publicado](https://fundacionecopiensaevolution.github.io/ecoinversion-proye/) y [procedencia visual](creditos.html). Se preserva la estructura de datos y no se afirma que las imágenes sean pruebas de ejecución.

@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "fecha": "2026-11-30",
   "publico": true,
   "nota": "Fichas de referencia. Fondos no verificados en tiempo real; estados no son certificaciones. Expedientes privados en Drive.",
@@ -247,7 +247,12 @@
         "th"
       ],
       "refs": [],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/eco-med-ai.svg"
+      },
+      "resumen_corto": "Dos modelos anatómicos 3D sincronizados por datos compactos para asistir a rescatistas y especialistas en zonas con poca cobertura."
     },
     {
       "id": "ecobionica",
@@ -268,7 +273,14 @@
       "refs": [
         "ECOBIONICA"
       ],
-      "img": "ECOBIONICA/main/assets/eco_protesis_fotorealista.svg"
+      "img": "ECOBIONICA/main/assets/eco_protesis_fotorealista.svg",
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/ECOBIONICA/main/assets/eco_protesis_fotorealista.svg",
+        "descripcion": "Ilustración de prótesis del proyecto",
+        "fallback": "assets/ecobionica.svg"
+      },
+      "resumen_corto": "Diseño, fabricación 3D y validación de dispositivos de asistencia para inclusión y rehabilitación."
     },
     {
       "id": "liber-anatomiae",
@@ -286,7 +298,12 @@
         "unf"
       ],
       "refs": [],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/liber-anatomiae.svg"
+      },
+      "resumen_corto": "Anatomía interactiva, modelos tridimensionales y realidad aumentada para formación."
     },
     {
       "id": "mahro",
@@ -307,7 +324,14 @@
       "refs": [
         "modelo-gestion-de-riesgo-empresarial-mahro"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/modelo-gestion-de-riesgo-empresarial-mahro/main/assets/mahro-organigrama-empresa.png",
+        "descripcion": "Organigrama del modelo MAHRO",
+        "fallback": "assets/mahro.svg"
+      },
+      "resumen_corto": "Investigación doctoral en administración de crisis, resiliencia y continuidad organizacional."
     },
     {
       "id": "sci",
@@ -328,7 +352,12 @@
       "refs": [
         "https://instructorandradedcc.github.io/modelo-sci-dcc/"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/sci.svg"
+      },
+      "resumen_corto": "Coordinación de incidentes mediante objetivos, recursos, funciones y períodos operacionales."
     },
     {
       "id": "rescate",
@@ -347,7 +376,12 @@
         "undp"
       ],
       "refs": [],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/rescate.svg"
+      },
+      "resumen_corto": "Formación y herramientas para rescate, atención prehospitalaria y comunicación de emergencia."
     },
     {
       "id": "sieviv",
@@ -368,7 +402,12 @@
       "refs": [
         "base-d-datos-estructurales-emergencia-"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/sieviv.svg"
+      },
+      "resumen_corto": "Evaluación técnica de daños en viviendas y priorización de la recuperación territorial."
     },
     {
       "id": "prevencion-riesgo",
@@ -388,7 +427,12 @@
         "minc"
       ],
       "refs": [],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/prevencion-riesgo.svg"
+      },
+      "resumen_corto": "Mapas de amenazas, alertas tempranas y preparación comunitaria ante desastres."
     },
     {
       "id": "ecoagent",
@@ -409,7 +453,12 @@
       "refs": [
         "ECOAGENT-Open-Source-Browser-Automation"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/ecoagent.svg"
+      },
+      "resumen_corto": "Automatización web supervisada, formularios, documentos y trazabilidad de trámites."
     },
     {
       "id": "ecoblend",
@@ -430,7 +479,12 @@
       "refs": [
         "creador-3d-online"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/ecoblend.svg"
+      },
+      "resumen_corto": "Modelado 3D, conversión de planos, CAD, Blender y visualización inmersiva."
     },
     {
       "id": "ecomobile",
@@ -449,7 +503,12 @@
         "sentient"
       ],
       "refs": [],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/ecomobile.svg"
+      },
+      "resumen_corto": "Investigación de IA local, realidad aumentada y software móvil de bajo consumo."
     },
     {
       "id": "conectividad",
@@ -468,7 +527,12 @@
         "minc"
       ],
       "refs": [],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/conectividad.svg"
+      },
+      "resumen_corto": "Comunicaciones resilientes mediante radio digital, redes mesh y canales adaptativos."
     },
     {
       "id": "ecoajedrez",
@@ -487,7 +551,14 @@
       "refs": [
         "Ecoajedrez-AR"
       ],
-      "img": "Ecoajedrez-AR/main/ecoajedrez.PNG"
+      "img": "Ecoajedrez-AR/main/ecoajedrez.PNG",
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecoajedrez-AR/main/ecoajedrez.PNG",
+        "descripcion": "Recurso gráfico de Ecoajedrez",
+        "fallback": "assets/ecoajedrez.svg"
+      },
+      "resumen_corto": "Ajedrez 3D con realidad aumentada experimental, IA rival y modalidades de juego."
     },
     {
       "id": "3line-ar",
@@ -506,7 +577,12 @@
       "refs": [
         "3d-line"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/3line-ar.svg"
+      },
+      "resumen_corto": "Videojuego táctico tridimensional por turnos y experiencias de realidad aumentada."
     },
     {
       "id": "aula-virtual",
@@ -528,7 +604,12 @@
         "aula-virtual-ecopiensa",
         "eco-Notas"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/aula-virtual.svg"
+      },
+      "resumen_corto": "Formación virtual, contenidos educativos y herramientas de organización de notas."
     },
     {
       "id": "libros-interactivos",
@@ -548,7 +629,14 @@
         "Prema-Marga-BOOK",
         "ecopresentacione"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Prema-Marga-BOOK/main/un%20camino%20en_page-0001.jpg",
+        "descripcion": "Portada del libro Prema Marga",
+        "fallback": "assets/libros-interactivos.svg"
+      },
+      "resumen_corto": "Edición digital, publicaciones accesibles y experiencias multimedia interactivas."
     },
     {
       "id": "ecorecycle",
@@ -572,7 +660,14 @@
         "Ecorecycle",
         "ecorecycle-evolution-2d"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/ecopresentacione/main/imagenes/procesos-transformacion/fase-02-preclasificacion.jpg",
+        "descripcion": "Representación de preclasificación de materiales",
+        "fallback": "assets/ecorecycle.svg"
+      },
+      "resumen_corto": "Aprovechamiento integral de residuos y desarrollo de rutas de valorización diferenciadas."
     },
     {
       "id": "ecobeneficios",
@@ -594,7 +689,14 @@
         "ecoDescuentos",
         "Ecorecycle"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecotiendas/imagenes/eco_tienda_comunitaria.jpg",
+        "descripcion": "Concepto de ecotienda comunitaria",
+        "fallback": "assets/ecobeneficios.svg"
+      },
+      "resumen_corto": "Información de incentivos, canje y beneficios sujetos a requisitos de economía circular."
     },
     {
       "id": "recicle-cost",
@@ -614,7 +716,14 @@
       "refs": [
         "recicle-cost"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecocia/imagenes/recepcion_y_pesaje.jpg",
+        "descripcion": "Escena conceptual de recepción y pesaje",
+        "fallback": "assets/recicle-cost.svg"
+      },
+      "resumen_corto": "Análisis de costos, operación, rutas y sostenibilidad económica del aprovechamiento."
     },
     {
       "id": "pet",
@@ -636,7 +745,14 @@
         "Ecorecycle",
         "ECOBIONICA"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/reciclables-secos/productos/escamas-lavadas.jpg",
+        "descripcion": "Escamas plásticas lavadas, imagen de referencia",
+        "fallback": "assets/pet.svg"
+      },
+      "resumen_corto": "Transformación de plásticos recuperados y desarrollo experimental de materiales y filamentos."
     },
     {
       "id": "rcd",
@@ -658,7 +774,14 @@
         "Ecorecycle",
         "ecomoldes"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/ecopresentacione/main/imagenes/procesos-transformacion/fase-03-trituracion.jpg",
+        "descripcion": "Proceso ilustrativo de trituración",
+        "fallback": "assets/rcd.svg"
+      },
+      "resumen_corto": "Investigación de residuos de construcción y demolición como insumos para nuevos materiales."
     },
     {
       "id": "mellis",
@@ -680,7 +803,14 @@
         "mellis-arcilla-investigation",
         "ecomoldes"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/atlas-integrado/aplicaciones/ladrillos-no-cocidos.jpg",
+        "descripcion": "Referencia visual de ladrillos no cocidos",
+        "fallback": "assets/mellis.svg"
+      },
+      "resumen_corto": "Arcillas, geometrías modulares, moldes y sistemas de fabricación constructiva."
     },
     {
       "id": "vivienda",
@@ -701,7 +831,14 @@
       "refs": [
         "Ecorecycle"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/ecopresentacione/main/imagenes/modelos/paquete-14-viviendas/casa-sostenible.jpg",
+        "descripcion": "Modelo conceptual de vivienda sostenible",
+        "fallback": "assets/vivienda.svg"
+      },
+      "resumen_corto": "Diseño modular, eficiencia de recursos y materiales alternativos para el hábitat rural."
     },
     {
       "id": "vias",
@@ -720,7 +857,14 @@
         "apc"
       ],
       "refs": [],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/ecopresentacione/main/imagenes/modelos/paquete-12-vias/via-rural.jpg",
+        "descripcion": "Modelo conceptual de vía rural",
+        "fallback": "assets/vias.svg"
+      },
+      "resumen_corto": "Materiales recuperados, mantenimiento vial, drenajes y conectividad de territorios rurales."
     },
     {
       "id": "energia",
@@ -739,7 +883,14 @@
         "secop"
       ],
       "refs": [],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecoaldeas/paquete-02/07_captacion_y_riego_protegido.jpg",
+        "descripcion": "Captación y riego, imagen conceptual",
+        "fallback": "assets/energia.svg"
+      },
+      "resumen_corto": "Agua, energía y sistemas de respaldo para hábitats y operaciones resilientes."
     },
     {
       "id": "ecoguia",
@@ -762,7 +913,14 @@
         "ecoguia-ecoaldea",
         "Ecorecycle"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/ecoguia-ecoaldea/main/assets/fotos/02_finca_integral_sistematica.jpg",
+        "descripcion": "Modelo conceptual de finca integral",
+        "fallback": "assets/ecoguia.svg"
+      },
+      "resumen_corto": "Fincas familiares diversificadas, seguridad alimentaria, suelo vivo y capacitación rural."
     },
     {
       "id": "ecocia",
@@ -784,7 +942,14 @@
         "Ecorecycle",
         "ecorecycle-evolution-2d"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecocia/imagenes/transformacion_agroindustrial.jpg",
+        "descripcion": "Transformación agroindustrial, imagen conceptual",
+        "fallback": "assets/ecocia.svg"
+      },
+      "resumen_corto": "Transformación, agregación de valor y distribución de excedentes agropecuarios."
     },
     {
       "id": "miel",
@@ -805,7 +970,14 @@
       "refs": [
         "Miel-Ecopiensa"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "referencia institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Miel-Ecopiensa/main/Gemini_Generated_Image_2frm5v2frm5v2frm.jpeg",
+        "descripcion": "Ilustración del proyecto de apicultura",
+        "fallback": "assets/miel.svg"
+      },
+      "resumen_corto": "Apicultura, biodiversidad, polinizadores y educación comunitaria."
     },
     {
       "id": "centro-comunitario",
@@ -826,7 +998,12 @@
       "refs": [
         "centro-de-gestion-organizativa-cali-con-vos"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/centro-comunitario.svg"
+      },
+      "resumen_corto": "Formación, inclusión digital y espacios de acceso comunitario a tecnología."
     },
     {
       "id": "servicios",
@@ -846,7 +1023,12 @@
       "refs": [
         "PAGINA"
       ],
-      "img": null
+      "img": null,
+      "visual": {
+        "tipo": "ilustración conceptual",
+        "ruta": "assets/servicios.svg"
+      },
+      "resumen_corto": "Consultoría, gestión ambiental, SST, proyectos y cooperación con municipios y empresas."
     }
   ]
 }
