@@ -1,0 +1,852 @@
+{
+  "version": "1.0",
+  "fecha": "2026-11-30",
+  "publico": true,
+  "nota": "Fichas de referencia. Fondos no verificados en tiempo real; estados no son certificaciones. Expedientes privados en Drive.",
+  "lineas": {
+    "salud": {
+      "name": "Salud y bioingeniería",
+      "color": "#087f83",
+      "symbols": [
+        "M65 57 h44 m-22 -22 v44",
+        "M190 40 h75 v55 h-75 z M210 105 h35",
+        "M325 34 a12 12 0 1 0 0 24 a12 12 0 1 0 0 -24 M300 100 l10 -33 h30 l10 33 M310 100 v20 M340 100 v20"
+      ]
+    },
+    "riesgo": {
+      "name": "Riesgo, rescate y emergencias",
+      "color": "#ac5926",
+      "symbols": [
+        "M60 100 L90 40 L120 100 Z M90 62 v16 M90 86 v2",
+        "M190 42 h75 v62 h-75 z M200 55 h55 M200 68 h55 M200 81 h35",
+        "M300 100 v-52 h55 v52 M310 100 v-22 h35 v22 M315 60 h7 M336 60 h7"
+      ]
+    },
+    "ia": {
+      "name": "IA, software y conectividad",
+      "color": "#375eaa",
+      "symbols": [
+        "M60 45 h60 v55 h-60 z M70 35 v10 M90 35 v10 M110 35 v10 M70 100 v10 M90 100 v10 M110 100 v10 M75 60 h30 v25 h-30 z",
+        "M195 42 h65 v48 h-65 z M210 103 h35 M227 90 v13",
+        "M300 70 q30 -38 60 0 M310 82 q20 -25 40 0 M320 94 q10 -13 20 0 M330 105 v2"
+      ]
+    },
+    "educacion": {
+      "name": "Educación, libros y videojuegos",
+      "color": "#7155a4",
+      "symbols": [
+        "M60 45 q20 -10 35 2 q15 -12 35 -2 v55 q-20 -10 -35 2 q-15 -12 -35 -2 z M95 47 v55",
+        "M195 48 h65 v52 h-65 z M205 60 h45 M205 74 h32 M205 88 h40",
+        "M305 65 q-15 0 -15 22 q0 19 17 9 l12 -10 h22 l12 10 q17 10 17 -9 q0 -22 -15 -22 z M305 74 v14 M298 81 h14 M345 77 h2 M355 85 h2"
+      ]
+    },
+    "ambiente": {
+      "name": "Ambiente y economía circular",
+      "color": "#238052",
+      "symbols": [
+        "M60 75 q0 -35 30 -35 l-6 -8 M90 40 l-10 12 M110 52 q30 20 10 45 l12 -1 M120 97 l-4 -12 M100 110 q-35 10 -43 -20 l-7 9 M57 90 l14 2",
+        "M195 100 h65 M200 100 v-45 h55 v45 M213 55 v-15 h28 v15 M218 73 h20 M218 86 h20",
+        "M305 105 v-35 q0 -30 45 -30 q0 40 -45 40 M305 85 q-30 -25 -37 -8 q8 30 37 28"
+      ]
+    },
+    "habitat": {
+      "name": "Hábitat, construcción y vías",
+      "color": "#966a32",
+      "symbols": [
+        "M55 70 l35 -30 35 30 v38 h-70 z M80 108 v-30 h20 v30",
+        "M190 50 h75 v58 h-75 z M190 69 h75 M190 88 h75 M215 50 v19 M240 69 v19 M215 88 v20",
+        "M305 108 l15 -70 h20 l15 70 M330 45 v12 M330 68 v12 M330 91 v12"
+      ]
+    },
+    "rural": {
+      "name": "Agricultura y desarrollo territorial",
+      "color": "#527b31",
+      "symbols": [
+        "M60 105 h60 M90 105 v-60 M90 70 q-35 0 -35 -25 q30 -5 35 25 M90 85 q35 0 35 -25 q-30 -5 -35 25",
+        "M190 85 q35 -38 70 0 q-35 38 -70 0 M190 85 l-12 -14 v28 z M244 82 h2",
+        "M300 50 h55 v55 h-55 z M300 68 h55 M300 86 h55 M318 50 v55 M337 50 v55"
+      ]
+    },
+    "social": {
+      "name": "Inclusión y fortalecimiento comunitario",
+      "color": "#8b527b",
+      "symbols": [
+        "M90 40 a13 13 0 1 0 0 26 a13 13 0 1 0 0 -26 M65 108 v-16 q0 -20 25 -20 q25 0 25 20 v16",
+        "M225 40 a13 13 0 1 0 0 26 a13 13 0 1 0 0 -26 M200 108 v-16 q0 -20 25 -20 q25 0 25 20 v16",
+        "M330 40 a13 13 0 1 0 0 26 a13 13 0 1 0 0 -26 M305 108 v-16 q0 -20 25 -20 q25 0 25 20 v16"
+      ]
+    }
+  },
+  "fuentes": {
+    "ardc": [
+      "ARDC",
+      "https://www.ardc.net/apply/"
+    ],
+    "openai": [
+      "OpenAI Researcher Access",
+      "https://openai.com/form/researcher-access-program/"
+    ],
+    "hf": [
+      "Hugging Face GPU",
+      "https://huggingface.co/docs/hub/spaces-gpus"
+    ],
+    "mozilla": [
+      "Mozilla Foundation",
+      "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/"
+    ],
+    "nvidia": [
+      "NVIDIA Academic Grants",
+      "https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/"
+    ],
+    "isoc": [
+      "Internet Society Foundation",
+      "https://www.isocfoundation.org/grant-programme/"
+    ],
+    "gsma": [
+      "GSMA Innovation Fund",
+      "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/"
+    ],
+    "elrha": [
+      "Elrha",
+      "https://www.elrha.org/funding-opportunities"
+    ],
+    "gcc": [
+      "Grand Challenges Canada",
+      "https://www.grandchallenges.ca/apply-for-funding/"
+    ],
+    "gates": [
+      "Grand Challenges",
+      "https://gcgh.grandchallenges.org/grant-opportunities"
+    ],
+    "gdpc": [
+      "Global Disaster Preparedness Center",
+      "https://preparecenter.org/"
+    ],
+    "undrr": [
+      "UNDRR",
+      "https://www.undrr.org/"
+    ],
+    "minc": [
+      "Minciencias",
+      "https://minciencias.gov.co/convocatorias/TODAS"
+    ],
+    "apc": [
+      "APC Colombia",
+      "https://www.apccolombia.gov.co/"
+    ],
+    "bid": [
+      "BID Lab",
+      "https://bidlab.org/"
+    ],
+    "unf": [
+      "UNICEF Venture Fund",
+      "https://www.unicefventurefund.org/"
+    ],
+    "nlnet": [
+      "NLnet",
+      "https://nlnet.nl/propose/"
+    ],
+    "sentient": [
+      "Sentient Foundation",
+      "https://sentient.foundation/grants"
+    ],
+    "ieee": [
+      "IEEE Humanitarian Technologies",
+      "https://ieeeht.org/"
+    ],
+    "iki": [
+      "IKI Small Grants",
+      "https://iki-small-grants.de/funding/"
+    ],
+    "cfh": [
+      "Conservation, Food & Health Foundation",
+      "https://cfhfoundation.grantsmanagement08.com/?page_id=6"
+    ],
+    "gg": [
+      "GlobalGiving",
+      "https://www.globalgiving.org/"
+    ],
+    "awesome": [
+      "Awesome Foundation",
+      "https://www.awesomefoundation.org/en/submissions/new"
+    ],
+    "ungm": [
+      "UNGM — contratación",
+      "https://www.ungm.org/"
+    ],
+    "epic": [
+      "Epic MegaGrants",
+      "https://www.unrealengine.com/en-US/megagrants"
+    ],
+    "mintic": [
+      "MinTIC",
+      "https://www.mintic.gov.co/"
+    ],
+    "sena": [
+      "SENA Fondo Emprender",
+      "https://www.fondoemprender.com/"
+    ],
+    "inno": [
+      "iNNpulsa Colombia",
+      "https://www.innpulsacolombia.com/"
+    ],
+    "microsoft": [
+      "Microsoft Nonprofits",
+      "https://www.microsoft.com/en-us/nonprofits"
+    ],
+    "aws": [
+      "AWS Nonprofits",
+      "https://aws.amazon.com/government-education/nonprofits/"
+    ],
+    "fao": [
+      "FAO",
+      "https://www.fao.org/"
+    ],
+    "gef": [
+      "GEF Small Grants Programme",
+      "https://sgp.undp.org/"
+    ],
+    "undp": [
+      "PNUD Colombia",
+      "https://www.undp.org/es/colombia"
+    ],
+    "secop": [
+      "SECOP II",
+      "https://www.colombiacompra.gov.co/secop/secop-ii"
+    ],
+    "caf": [
+      "CAF",
+      "https://www.caf.com/"
+    ],
+    "th": [
+      "Transform Health",
+      "https://transformhealthcoalition.org/opportunities/"
+    ]
+  },
+  "proyectos": [
+    {
+      "id": "eco-med-ai",
+      "g": "salud",
+      "title": "ECO-MED AI · Telemedicina rural y RA",
+      "state": "Investigación propuesta",
+      "summary": "Aplicación para rescatistas y central médica con el mismo modelo anatómico 3D precargado. El móvil estima morfología externa, pose y referencias corporales; transmite parámetros compactos y datos medidos, no fotografías clínicas como requisito del flujo principal. La central adapta el modelo local, el especialista marca referencias e indicaciones y devuelve anotaciones codificadas que se registran en RA sobre el paciente. Canales adaptativos para cobertura débil o intermitente.",
+      "deliver": "Prueba de sincronización de modelos; protocolo versionado; estación IA; simulación de anotaciones AR; piloto controlado y validación independiente.",
+      "need": "GPU, móviles, sensores, radio/pasarelas, desarrollo, personal clínico, simuladores, ética y seguridad.",
+      "metrics": "Bytes por intercambio, latencia, pérdida de paquetes, error de registro espacial, incertidumbre y desempeño en simulación. No inferir anatomía interna ni lesiones no observadas; si faltan datos diagnósticos, escalar a atención convencional. No probar maniobras invasivas en pacientes sin aprobación y validación.",
+      "fs": [
+        "ardc",
+        "openai",
+        "hf",
+        "mozilla",
+        "nvidia",
+        "isoc",
+        "gsma",
+        "elrha",
+        "gcc",
+        "minc",
+        "th"
+      ],
+      "refs": [],
+      "img": null
+    },
+    {
+      "id": "ecobionica",
+      "g": "salud",
+      "title": "ECOBIONICA · Prótesis e inclusión",
+      "state": "Iniciativa con repositorio",
+      "summary": "Investigación de dispositivos de asistencia y prototipos de prótesis mediante fabricación 3D y aprovechamiento responsable de materiales, con evaluación técnica y clínica.",
+      "deliver": "Diseño, prototipos de banco, validación de materiales y alianzas de rehabilitación.",
+      "need": "Impresoras, escáner, GPU, materiales, equipos PET y profesionales.",
+      "metrics": "Prototipos ensayados, resistencia, trazabilidad, alianzas; ningún dispositivo se presume aprobado para uso clínico.",
+      "fs": [
+        "gcc",
+        "gg",
+        "awesome",
+        "minc",
+        "apc"
+      ],
+      "refs": [
+        "ECOBIONICA"
+      ],
+      "img": "ECOBIONICA/main/assets/eco_protesis_fotorealista.svg"
+    },
+    {
+      "id": "liber-anatomiae",
+      "g": "salud",
+      "title": "Liber Anatomiae · Anatomía digital",
+      "state": "Desarrollo reportado; acceso restringido",
+      "summary": "Libros y recursos anatómicos interactivos, modelos 3D y realidad aumentada para formación. Puede aportar activos al proyecto médico cuando se aclaren sus licencias.",
+      "deliver": "Biblioteca de modelos revisados, lecciones y evaluación educativa.",
+      "need": "Modelado, licencias anatómicas, revisión docente, dispositivos AR.",
+      "metrics": "Modelos revisados, lecciones accesibles y pruebas de aprendizaje.",
+      "fs": [
+        "hf",
+        "nvidia",
+        "minc",
+        "unf"
+      ],
+      "refs": [],
+      "img": null
+    },
+    {
+      "id": "mahro",
+      "g": "riesgo",
+      "title": "MAHRO · Administración de emergencias",
+      "state": "Prototipo documentado",
+      "summary": "Modelo Administrativo Híbrido de Resiliencia Organizacional: investigación doctoral de administración, adaptación empresarial, gobernanza de crisis, continuidad y coordinación interorganizacional.",
+      "deliver": "Validación del modelo mediante casos y ejercicios; tablero, directorios, planes y recuperación.",
+      "need": "Investigación, equipo interdisciplinario, pruebas empresariales y seguridad de datos.",
+      "metrics": "Ejercicios evaluados, tiempos de coordinación, brechas identificadas; prototipo local sin sincronización multiusuario validada.",
+      "fs": [
+        "elrha",
+        "gdpc",
+        "minc",
+        "undrr",
+        "apc"
+      ],
+      "refs": [
+        "modelo-gestion-de-riesgo-empresarial-mahro"
+      ],
+      "img": null
+    },
+    {
+      "id": "sci",
+      "g": "riesgo",
+      "title": "SCI · Sistema de Comando de Incidentes",
+      "state": "Referencia y ampliación propuesta",
+      "summary": "Herramientas para organizar funciones, objetivos, recursos, períodos operacionales y coordinación en emergencias, interoperables con MAHRO sin confundir ambos modelos.",
+      "deliver": "Tablero SCI, formatos, ejercicios de escritorio, interoperabilidad y uso offline.",
+      "need": "Desarrollo, simulación, instructores y comunicaciones.",
+      "metrics": "Tiempo de establecimiento del comando, completitud de registros y coordinación en ejercicios.",
+      "fs": [
+        "gdpc",
+        "elrha",
+        "undrr",
+        "ieee",
+        "minc"
+      ],
+      "refs": [
+        "https://instructorandradedcc.github.io/modelo-sci-dcc/"
+      ],
+      "img": null
+    },
+    {
+      "id": "rescate",
+      "g": "riesgo",
+      "title": "Rescate y atención prehospitalaria",
+      "state": "Línea propuesta",
+      "summary": "Formación y herramientas digitales para búsqueda y rescate, atención inicial, coordinación de socorristas y comunicación con especialistas. No sustituye formación certificada ni protocolos oficiales.",
+      "deliver": "Simuladores, guías revisadas por instructores, ejercicios y evaluación de conectividad.",
+      "need": "Simuladores, equipos de comunicación, capacitación, EPP y aliados.",
+      "metrics": "Ejercicios y participantes evaluados, fiabilidad de comunicaciones y desempeño bajo protocolos.",
+      "fs": [
+        "elrha",
+        "gdpc",
+        "ardc",
+        "apc",
+        "undp"
+      ],
+      "refs": [],
+      "img": null
+    },
+    {
+      "id": "sieviv",
+      "g": "riesgo",
+      "title": "SIEVIV · Evaluación de daños en viviendas",
+      "state": "Prototipo documentado",
+      "summary": "Sistema de evaluación de daños en viviendas de Tuluá; levantamiento estructural, reportes y priorización para recuperación, sujeto a revisión profesional.",
+      "deliver": "Formularios offline, mapas, reportes y flujo de revisión técnica.",
+      "need": "Ingeniería estructural, georreferenciación, pruebas y equipos de campo.",
+      "metrics": "Fichas revisadas, tiempo de evaluación y calidad del dato; no certifica habitabilidad automáticamente.",
+      "fs": [
+        "gdpc",
+        "undrr",
+        "minc",
+        "caf",
+        "secop"
+      ],
+      "refs": [
+        "base-d-datos-estructurales-emergencia-"
+      ],
+      "img": null
+    },
+    {
+      "id": "prevencion-riesgo",
+      "g": "riesgo",
+      "title": "Prevención, alertas y resiliencia territorial",
+      "state": "Línea propuesta",
+      "summary": "Gestión prospectiva y correctiva del riesgo, mapas de amenaza, vulnerabilidad, alertas tempranas, preparación comunitaria y recuperación.",
+      "deliver": "Diagnóstico participativo, simulacros, indicadores, tablero territorial y alertas con autoridad competente.",
+      "need": "Sensores, mapas, capacitación y alianzas municipales.",
+      "metrics": "Comunidades capacitadas, cobertura de alertas y tiempos de respuesta en simulaciones.",
+      "fs": [
+        "iki",
+        "gdpc",
+        "undrr",
+        "undp",
+        "apc",
+        "minc"
+      ],
+      "refs": [],
+      "img": null
+    },
+    {
+      "id": "ecoagent",
+      "g": "ia",
+      "title": "ECOAGENT · Automatización de navegador",
+      "state": "Repositorio y pruebas de desarrollo",
+      "summary": "Automatización web supervisada para investigación, accesibilidad y trámites, con controles explícitos de autorización, documentos y verificación de resultados.",
+      "deliver": "Motor de navegación, formularios, pruebas de seguridad, trazabilidad e interoperabilidad.",
+      "need": "Desarrollo, pruebas multiplataforma, infraestructura y documentación.",
+      "metrics": "Flujos exitosos con comprobante, fallos reproducibles, accesibilidad y pruebas de autorización.",
+      "fs": [
+        "sentient",
+        "nlnet",
+        "mozilla",
+        "hf",
+        "ieee"
+      ],
+      "refs": [
+        "ECOAGENT-Open-Source-Browser-Automation"
+      ],
+      "img": null
+    },
+    {
+      "id": "ecoblend",
+      "g": "ia",
+      "title": "ECOBLEND y Creador 3D",
+      "state": "Desarrollo y repositorio relacionado",
+      "summary": "Herramientas de modelado 3D, conversión de planos, integración CAD/Blender y visualización RA para educación, ingeniería y diseño.",
+      "deliver": "Conector, generador de modelos, visor y formatos interoperables.",
+      "need": "GPU, desarrollo CAD, pruebas y activos con licencia.",
+      "metrics": "Modelos exportados, precisión dimensional y pruebas de interoperabilidad.",
+      "fs": [
+        "hf",
+        "nvidia",
+        "nlnet",
+        "minc",
+        "sentient"
+      ],
+      "refs": [
+        "creador-3d-online"
+      ],
+      "img": null
+    },
+    {
+      "id": "ecomobile",
+      "g": "ia",
+      "title": "EcoMobile OS · IA móvil",
+      "state": "Investigación propuesta",
+      "summary": "Exploración de plataforma móvil con IA local, realidad aumentada y operación de bajo consumo y conectividad limitada mediante entornos autorizados.",
+      "deliver": "Prototipo en dispositivo compatible o emulador, módulos IA y pruebas de seguridad.",
+      "need": "Móviles de desarrollo, GPU, ingeniería y documentación.",
+      "metrics": "Latencia, consumo, compatibilidad y seguridad; no afirmar sistema operativo terminado.",
+      "fs": [
+        "mozilla",
+        "hf",
+        "nvidia",
+        "gsma",
+        "sentient"
+      ],
+      "refs": [],
+      "img": null
+    },
+    {
+      "id": "conectividad",
+      "g": "ia",
+      "title": "Conectividad rural resiliente",
+      "state": "Investigación propuesta",
+      "summary": "Infraestructura transversal para datos de bajo ancho de banda: radio digital, redes mesh, DTN, telefonía y pasarelas; estudio de cobertura y regulaciones.",
+      "deliver": "Protocolo de paquetes, pruebas de red, evaluación de disponibilidad y mecanismos alternativos.",
+      "need": "Módulos radio, pasarelas, instrumentación, energía de respaldo y permisos.",
+      "metrics": "Disponibilidad, tasa de entrega, consumo y latencia en escenarios reproducibles.",
+      "fs": [
+        "ardc",
+        "isoc",
+        "gsma",
+        "ieee",
+        "minc"
+      ],
+      "refs": [],
+      "img": null
+    },
+    {
+      "id": "ecoajedrez",
+      "g": "educacion",
+      "title": "Ecoajedrez 3D / AR",
+      "state": "Beta documentada",
+      "summary": "Videojuego de ajedrez tridimensional con modalidades locales, rival computacional y realidad aumentada experimental.",
+      "deliver": "Pruebas móviles, accesibilidad, modelos originales, multijugador y distribución.",
+      "need": "Arte 3D, programación, dispositivos, licencias y pruebas.",
+      "metrics": "Partidas completadas, rendimiento, pruebas AR y cumplimiento de licencias.",
+      "fs": [
+        "epic",
+        "mintic",
+        "inno"
+      ],
+      "refs": [
+        "Ecoajedrez-AR"
+      ],
+      "img": "Ecoajedrez-AR/main/ecoajedrez.PNG"
+    },
+    {
+      "id": "3line-ar",
+      "g": "educacion",
+      "title": "3 LINE-AR · Juego táctico 3D",
+      "state": "Beta documentada",
+      "summary": "Juego táctico por turnos, rival IA, salas privadas experimentales y modalidades Galáctico y Ascenso. AR en validación.",
+      "deliver": "Pruebas físicas, estabilidad de salas, accesibilidad, publicación responsable.",
+      "need": "Arte, desarrollo, pruebas Android y backend.",
+      "metrics": "Partidas, estabilidad, accesibilidad y pruebas de dispositivos; monetización no acreditada.",
+      "fs": [
+        "epic",
+        "mintic",
+        "inno"
+      ],
+      "refs": [
+        "3d-line"
+      ],
+      "img": null
+    },
+    {
+      "id": "aula-virtual",
+      "g": "educacion",
+      "title": "Aula virtual y EcoNotas",
+      "state": "Repositorios existentes",
+      "summary": "Herramientas para formación virtual, contenidos, seguimiento educativo y organización de notas; uso potencial en comunidades y formación técnica.",
+      "deliver": "Cursos piloto, módulos accesibles, seguimiento y formación docente.",
+      "need": "Diseño instruccional, contenidos, alojamiento, equipos y evaluación.",
+      "metrics": "Cursos publicados, participación y evaluación de aprendizaje.",
+      "fs": [
+        "unf",
+        "microsoft",
+        "aws",
+        "apc",
+        "mintic"
+      ],
+      "refs": [
+        "aula-virtual-ecopiensa",
+        "eco-Notas"
+      ],
+      "img": null
+    },
+    {
+      "id": "libros-interactivos",
+      "g": "educacion",
+      "title": "Libros digitales y EcoPresentaciones",
+      "state": "Repositorios existentes",
+      "summary": "Herramientas de publicación y presentación interactiva; libros digitales como Prema Marga y materiales con componentes 3D/RA cuando sea pertinente.",
+      "deliver": "Ediciones piloto accesibles, recursos multimedia y plantillas.",
+      "need": "Edición, derechos, ilustración, programación y distribución.",
+      "metrics": "Publicaciones, accesibilidad, revisión de derechos y uso educativo.",
+      "fs": [
+        "mintic",
+        "apc",
+        "inno"
+      ],
+      "refs": [
+        "Prema-Marga-BOOK",
+        "ecopresentacione"
+      ],
+      "img": null
+    },
+    {
+      "id": "ecorecycle",
+      "g": "ambiente",
+      "title": "ECORECYCLE · Aprovechamiento integral",
+      "state": "Catálogo documentado",
+      "summary": "Valorización de plástico, papel, cartón, metales, vidrio, madera, textiles, orgánicos, llantas, aceites, RAEE y RCD mediante rutas diferenciadas. Catálogo de aplicaciones, no inventario de plantas operativas.",
+      "deliver": "Caracterización, pilotos de separación y transformación, trazabilidad y educación.",
+      "need": "Equipos, logística, laboratorio, EPP y permisos por material.",
+      "metrics": "Toneladas verificadas, tasas de aprovechamiento y calidad; rutas autorizadas para residuos peligrosos.",
+      "fs": [
+        "iki",
+        "gef",
+        "apc",
+        "bid",
+        "gg",
+        "undp",
+        "secop"
+      ],
+      "refs": [
+        "Ecorecycle",
+        "ecorecycle-evolution-2d"
+      ],
+      "img": null
+    },
+    {
+      "id": "ecobeneficios",
+      "g": "ambiente",
+      "title": "ECOBENEFICIOS · EcoDescuentos y EcoTiendas",
+      "state": "Portal y conceptos existentes",
+      "summary": "Información sobre incentivos jurídicos, tarifarios y tributarios, canje y economía circular; beneficios sujetos a requisitos. No promete bonos automáticos.",
+      "deliver": "Catálogo normativo validado, simuladores, trazabilidad y pilotos de canje.",
+      "need": "Asesoría jurídica, software, educación y acuerdos comerciales.",
+      "metrics": "Fuentes vigentes revisadas, hogares vinculados y material recuperado.",
+      "fs": [
+        "bid",
+        "apc",
+        "gef",
+        "undp",
+        "inno"
+      ],
+      "refs": [
+        "ecoDescuentos",
+        "Ecorecycle"
+      ],
+      "img": null
+    },
+    {
+      "id": "recicle-cost",
+      "g": "ambiente",
+      "title": "Recicle Cost · Costos del reciclaje",
+      "state": "Repositorio existente",
+      "summary": "Herramientas de análisis de costos, rutas, operación y sostenibilidad económica del aprovechamiento.",
+      "deliver": "Modelo de costos contrastado, simulaciones y pruebas con datos operativos autorizados.",
+      "need": "Datos, desarrollo, evaluación económica y formación.",
+      "metrics": "Exactitud de estimaciones y casos de aplicación documentados.",
+      "fs": [
+        "bid",
+        "inno",
+        "apc",
+        "secop"
+      ],
+      "refs": [
+        "recicle-cost"
+      ],
+      "img": null
+    },
+    {
+      "id": "pet",
+      "g": "ambiente",
+      "title": "PET y fabricación circular",
+      "state": "Línea de investigación",
+      "summary": "Clasificación, limpieza y transformación de plásticos, producción experimental de filamentos y piezas no clínicas, con caracterización y trazabilidad.",
+      "deliver": "Piloto de materiales, pruebas de calidad y evaluación ambiental.",
+      "need": "Trituración, lavado, extrusión, laboratorio, seguridad industrial.",
+      "metrics": "Material procesado, rendimiento y propiedades medibles; no usar material reciclado en dispositivos médicos sin validación.",
+      "fs": [
+        "iki",
+        "gef",
+        "bid",
+        "minc",
+        "gg"
+      ],
+      "refs": [
+        "Ecorecycle",
+        "ECOBIONICA"
+      ],
+      "img": null
+    },
+    {
+      "id": "rcd",
+      "g": "habitat",
+      "title": "RCD · Materiales de construcción ecológicos",
+      "state": "Experiencia reportada e investigación propuesta",
+      "summary": "Aprovechamiento de escombros y otros materiales compatibles para piezas de construcción, ladrillos modulares y aplicaciones no estructurales hasta validación.",
+      "deliver": "Caracterización, mezclas experimentales, ensayos y diseño de productos.",
+      "need": "Laboratorio, moldes, trituración, transporte, equipos y profesionales.",
+      "metrics": "Resistencia, absorción, durabilidad, contenido reciclado y cumplimiento técnico.",
+      "fs": [
+        "minc",
+        "iki",
+        "bid",
+        "gef",
+        "secop"
+      ],
+      "refs": [
+        "Ecorecycle",
+        "ecomoldes"
+      ],
+      "img": null
+    },
+    {
+      "id": "mellis",
+      "g": "habitat",
+      "title": "MELLIS ARCILLA y EcoMoldes",
+      "state": "Repositorios existentes",
+      "summary": "Investigación de arcillas, geometrías modulares, moldes y sistemas de fabricación para construcción sostenible. Validar formulaciones y titularidad antes de divulgación técnica.",
+      "deliver": "Series de muestras, moldes piloto, ensayos y evaluación de fabricación.",
+      "need": "Arcillas, laboratorio, moldes, maquinaria y diseño.",
+      "metrics": "Ensayos reproducibles y costos unitarios; no asumir certificación constructiva.",
+      "fs": [
+        "minc",
+        "bid",
+        "inno",
+        "sena"
+      ],
+      "refs": [
+        "MELLIS-ARCILLA",
+        "mellis-arcilla-investigation",
+        "ecomoldes"
+      ],
+      "img": null
+    },
+    {
+      "id": "vivienda",
+      "g": "habitat",
+      "title": "Vivienda y hábitat sostenible",
+      "state": "Línea propuesta con referencias",
+      "summary": "Diseño modular, eficiencia energética, agua, materiales alternativos y accesibilidad para vivienda social y rural.",
+      "deliver": "Diseño piloto, planos, pruebas de materiales y estimación de ciclo de vida.",
+      "need": "Arquitectura, ingeniería, ensayos, permisos y materiales.",
+      "metrics": "Costos, desempeño energético y seguridad estructural verificada.",
+      "fs": [
+        "iki",
+        "caf",
+        "bid",
+        "minc",
+        "secop"
+      ],
+      "refs": [
+        "Ecorecycle"
+      ],
+      "img": null
+    },
+    {
+      "id": "vias",
+      "g": "habitat",
+      "title": "Vías sostenibles e infraestructura rural",
+      "state": "Línea propuesta",
+      "summary": "Investigación de soluciones de mantenimiento vial y aprovechamiento de materiales recuperados en aplicaciones compatibles, con drenaje y reducción del riesgo.",
+      "deliver": "Estudio de alternativas, ensayos de laboratorio y tramo piloto autorizado.",
+      "need": "Geotecnia, pavimentos, laboratorio, maquinaria y coordinación municipal.",
+      "metrics": "Durabilidad, drenaje, costos y desempeño según norma; sin afirmar tecnología certificada.",
+      "fs": [
+        "minc",
+        "caf",
+        "bid",
+        "secop",
+        "apc"
+      ],
+      "refs": [],
+      "img": null
+    },
+    {
+      "id": "energia",
+      "g": "habitat",
+      "title": "Energía, agua e infraestructura resiliente",
+      "state": "Línea propuesta",
+      "summary": "Soluciones de respaldo energético, aprovechamiento de agua y diseño de instalaciones para centros rurales, hábitat y operaciones de emergencia.",
+      "deliver": "Diagnóstico, diseños técnicos y piloto sujeto a permisos.",
+      "need": "Equipos solares, almacenamiento, medición, profesionales y mantenimiento.",
+      "metrics": "Continuidad energética, calidad de agua y desempeño medido.",
+      "fs": [
+        "iki",
+        "gef",
+        "caf",
+        "apc",
+        "secop"
+      ],
+      "refs": [],
+      "img": null
+    },
+    {
+      "id": "ecoguia",
+      "g": "rural",
+      "title": "ECOGUÍA · Ecoaldeas y ecogranjas",
+      "state": "Biblioteca en desarrollo",
+      "summary": "Modelo educativo de producción familiar diversificada, suelo vivo, piscicultura, aves, huertas, frutales y bioinsumos con barreras sanitarias.",
+      "deliver": "Guías, capacitación, módulos demostrativos y validación agronómica.",
+      "need": "Terreno piloto, equipos, agua, semillas, asistencia técnica y materiales.",
+      "metrics": "Familias capacitadas, producción medida, uso de agua y bioseguridad.",
+      "fs": [
+        "cfh",
+        "iki",
+        "gef",
+        "fao",
+        "gg",
+        "apc"
+      ],
+      "refs": [
+        "ecoguia-ecoaldea",
+        "Ecorecycle"
+      ],
+      "img": null
+    },
+    {
+      "id": "ecocia",
+      "g": "rural",
+      "title": "ECO-CIA · Transformación y comercialización",
+      "state": "Concepto documentado",
+      "summary": "Unidad diferenciada de las ecoaldeas para transformación, agregación de valor y distribución de excedentes agropecuarios y materiales compatibles.",
+      "deliver": "Modelo de operación, pruebas de mercado, trazabilidad y piloto de transformación.",
+      "need": "Equipos, infraestructura, permisos sanitarios y logística.",
+      "metrics": "Volúmenes comercializados, ingresos y trazabilidad sin mezclar flujos incompatibles.",
+      "fs": [
+        "bid",
+        "fao",
+        "apc",
+        "inno",
+        "sena"
+      ],
+      "refs": [
+        "Ecorecycle",
+        "ecorecycle-evolution-2d"
+      ],
+      "img": null
+    },
+    {
+      "id": "miel",
+      "g": "rural",
+      "title": "Miel Ecopiensa · Apicultura",
+      "state": "Repositorio existente",
+      "summary": "Apicultura, biodiversidad, formación y contenidos interactivos sobre abejas y polinizadores.",
+      "deliver": "Unidades demostrativas, formación, seguimiento de polinizadores y comercialización responsable.",
+      "need": "Colmenas, protección, asistencia técnica y recursos educativos.",
+      "metrics": "Colmenas monitoreadas, formación y calidad del producto.",
+      "fs": [
+        "cfh",
+        "iki",
+        "gef",
+        "fao",
+        "apc"
+      ],
+      "refs": [
+        "Miel-Ecopiensa"
+      ],
+      "img": null
+    },
+    {
+      "id": "centro-comunitario",
+      "g": "social",
+      "title": "Centro tecnológico y gestión comunitaria",
+      "state": "Propuesta y repositorio relacionado",
+      "summary": "Espacio de formación, inclusión digital, gestión organizativa y acompañamiento para comunidades, articulado con los proyectos tecnológicos y ambientales.",
+      "deliver": "Plan de operación, equipamiento, cursos piloto y alianzas.",
+      "need": "Alquiler, computadores, conectividad, instructores y mantenimiento.",
+      "metrics": "Participantes, acceso a equipos y resultados de formación.",
+      "fs": [
+        "microsoft",
+        "gg",
+        "apc",
+        "unf",
+        "awesome"
+      ],
+      "refs": [
+        "centro-de-gestion-organizativa-cali-con-vos"
+      ],
+      "img": null
+    },
+    {
+      "id": "servicios",
+      "g": "social",
+      "title": "Servicios técnicos y cooperación territorial",
+      "state": "Línea institucional",
+      "summary": "Consultoría, capacitación, gestión ambiental y SST, administración de proyectos, acompañamiento a municipios y empresas.",
+      "deliver": "Portafolio de servicios, propuestas contractuales y documentación de experiencia.",
+      "need": "Equipo técnico, herramientas, certificaciones y operación.",
+      "metrics": "Contratos radicados, ejecutados y evidencias de resultados.",
+      "fs": [
+        "secop",
+        "ungm",
+        "apc",
+        "bid"
+      ],
+      "refs": [
+        "PAGINA"
+      ],
+      "img": null
+    }
+  ]
+}
