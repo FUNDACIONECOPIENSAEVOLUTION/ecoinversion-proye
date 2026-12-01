@@ -1,0 +1,72 @@
+{
+  "actualizado": "2026-12-01",
+  "alcance": "Registro público parcial inicial",
+  "registros": [
+    {
+      "id": "EF-2026-1201-ARDC",
+      "fecha": "2026-12-01",
+      "fondo": "ARDC",
+      "proyecto": "Conectividad rural y emergencias",
+      "estado": "Consulta enviada",
+      "canal": "Correo",
+      "monto": "USD 30.000 preliminares",
+      "resumen": "Testbed abierto de comunicaciones, capacitación y mensajes sintéticos. Se solicitó revisión de encaje antes de radicar.",
+      "siguiente": "Esperar respuesta y preparar portal antes del 15/01/2027."
+    },
+    {
+      "id": "EF-2026-1201-EREF",
+      "fecha": "2026-12-01",
+      "fondo": "EREF",
+      "proyecto": "Aprovechamiento integral",
+      "estado": "Consulta enviada",
+      "canal": "Correo",
+      "monto": "No solicitado",
+      "resumen": "Revisión previa de modelo comparativo de recuperación de residuos secos, orgánicos y RCD.",
+      "siguiente": "Ajustar concepto y PI para ciclo mayo 2027."
+    },
+    {
+      "id": "EF-2026-1126-OPENAI",
+      "fecha": "2026-11-26",
+      "fondo": "OpenAI",
+      "proyecto": "Telemedicina de emergencia",
+      "estado": "Consulta enviada",
+      "canal": "Correo",
+      "monto": "No confirmado",
+      "resumen": "Consulta de elegibilidad de investigación y colaboración académica.",
+      "siguiente": "Revisar respuesta y formulario Researcher Access."
+    },
+    {
+      "id": "EF-2026-1129-OCEAN",
+      "fecha": "2026-11-29",
+      "fondo": "The Ocean Foundation",
+      "proyecto": "ECOGUÍA / ECORECYCLE",
+      "estado": "Carta de consulta enviada",
+      "canal": "Correo",
+      "monto": "No confirmado",
+      "resumen": "Prevención de contaminación por plásticos desde la fuente.",
+      "siguiente": "Revisar respuesta y requisitos."
+    },
+    {
+      "id": "EF-2026-CFH",
+      "fecha": "2026-12-01",
+      "fondo": "CFH Foundation",
+      "proyecto": "ECOGUÍA",
+      "estado": "Borrador",
+      "canal": "Portal",
+      "monto": "USD 40.000 preliminares",
+      "resumen": "Escuela rural de agroecología, alimentación y biodiversidad.",
+      "siguiente": "Validar beneficiarios, presupuesto y sitio antes de radicar."
+    },
+    {
+      "id": "EF-2026-MOZILLA",
+      "fecha": "2026-12-01",
+      "fondo": "Mozilla",
+      "proyecto": "ECO-MED AI",
+      "estado": "Borrador individual",
+      "canal": "Portal",
+      "monto": "USD 25.000 presupuesto de proyecto",
+      "resumen": "Investigación de IA local segura con baja conectividad.",
+      "siguiente": "Verificar disponibilidad personal y requisitos."
+    }
+  ]
+}

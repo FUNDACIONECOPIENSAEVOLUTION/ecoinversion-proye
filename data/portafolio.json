@@ -1,9 +1,18 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "fecha": "2026-12-01",
   "publico": true,
   "nota": "Fichas de referencia. Fondos no verificados en tiempo real; estados no son certificaciones. Expedientes privados en Drive.",
   "lineas": {
+    "ambiente": {
+      "name": "Aprovechamiento integral de residuos",
+      "color": "#238052",
+      "symbols": [
+        "M60 75 q0 -35 30 -35 l-6 -8 M90 40 l-10 12 M110 52 q30 20 10 45 l12 -1 M120 97 l-4 -12 M100 110 q-35 10 -43 -20 l-7 9 M57 90 l14 2",
+        "M195 100 h65 M200 100 v-45 h55 v45 M213 55 v-15 h28 v15 M218 73 h20 M218 86 h20",
+        "M305 105 v-35 q0 -30 45 -30 q0 40 -45 40 M305 85 q-30 -25 -37 -8 q8 30 37 28"
+      ]
+    },
     "salud": {
       "name": "Salud y bioingeniería",
       "color": "#087f83",
@@ -40,15 +49,6 @@
         "M305 65 q-15 0 -15 22 q0 19 17 9 l12 -10 h22 l12 10 q17 10 17 -9 q0 -22 -15 -22 z M305 74 v14 M298 81 h14 M345 77 h2 M355 85 h2"
       ]
     },
-    "ambiente": {
-      "name": "Ambiente y economía circular",
-      "color": "#238052",
-      "symbols": [
-        "M60 75 q0 -35 30 -35 l-6 -8 M90 40 l-10 12 M110 52 q30 20 10 45 l12 -1 M120 97 l-4 -12 M100 110 q-35 10 -43 -20 l-7 9 M57 90 l14 2",
-        "M195 100 h65 M200 100 v-45 h55 v45 M213 55 v-15 h28 v15 M218 73 h20 M218 86 h20",
-        "M305 105 v-35 q0 -30 45 -30 q0 40 -45 40 M305 85 q-30 -25 -37 -8 q8 30 37 28"
-      ]
-    },
     "habitat": {
       "name": "Hábitat, construcción y vías",
       "color": "#966a32",
@@ -74,6 +74,15 @@
         "M90 40 a13 13 0 1 0 0 26 a13 13 0 1 0 0 -26 M65 108 v-16 q0 -20 25 -20 q25 0 25 20 v16",
         "M225 40 a13 13 0 1 0 0 26 a13 13 0 1 0 0 -26 M200 108 v-16 q0 -20 25 -20 q25 0 25 20 v16",
         "M330 40 a13 13 0 1 0 0 26 a13 13 0 1 0 0 -26 M305 108 v-16 q0 -20 25 -20 q25 0 25 20 v16"
+      ]
+    },
+    "ambiental": {
+      "name": "Gestión ambiental, clima y biodiversidad",
+      "color": "#426c45",
+      "symbols": [
+        "M60 75 q0 -35 30 -35 l-6 -8 M90 40 l-10 12 M110 52 q30 20 10 45 l12 -1 M120 97 l-4 -12 M100 110 q-35 10 -43 -20 l-7 9 M57 90 l14 2",
+        "M195 100 h65 M200 100 v-45 h55 v45 M213 55 v-15 h28 v15 M218 73 h20 M218 86 h20",
+        "M305 105 v-35 q0 -30 45 -30 q0 40 -45 40 M305 85 q-30 -25 -37 -8 q8 30 37 28"
       ]
     }
   },
@@ -221,6 +230,34 @@
     "th": [
       "Transform Health",
       "https://transformhealthcoalition.org/opportunities/"
+    ],
+    "eref": [
+      "EREF Research Grants",
+      "https://erefdn.org/research-grants/"
+    ],
+    "kusanone": [
+      "Japón KUSANONE",
+      "https://www.colombia.emb-japan.go.jp/itpr_es/cooperacionKUSANONE.html"
+    ],
+    "claude": [
+      "Anthropic AI for Science",
+      "https://www.anthropic.com/news/expanding-support-for-scientists"
+    ],
+    "google": [
+      "Google for Nonprofits",
+      "https://www.google.com/nonprofits/"
+    ],
+    "opennpo": [
+      "OpenAI for Nonprofits",
+      "https://help.openai.com/en/articles/9359041-openai-for-nonprofits"
+    ],
+    "awscredit": [
+      "AWS Nonprofit Credit Program",
+      "https://aws.amazon.com/government-education/nonprofits/nonprofit-credit-program/"
+    ],
+    "googlescience": [
+      "Google.org AI for Science",
+      "https://www.google.org/impact-challenges/ai-science/"
     ]
   },
   "proyectos": [
@@ -654,7 +691,8 @@
         "bid",
         "gg",
         "undp",
-        "secop"
+        "secop",
+        "eref"
       ],
       "refs": [
         "Ecorecycle",
@@ -756,10 +794,10 @@
     },
     {
       "id": "rcd",
-      "g": "habitat",
-      "title": "RCD · Materiales de construcción ecológicos",
+      "g": "ambiente",
+      "title": "RCD · Aprovechamiento de escombros",
       "state": "Experiencia reportada e investigación propuesta",
-      "summary": "Aprovechamiento de escombros y otros materiales compatibles para piezas de construcción, ladrillos modulares y aplicaciones no estructurales hasta validación.",
+      "summary": "Aprovechamiento de escombros y otros materiales compatibles para piezas de construcción, ladrillos modulares y aplicaciones no estructurales hasta validación. La transformación constructiva se articula con MELLIS, vivienda y vías; la recuperación de residuos es el eje de esta ficha.",
       "deliver": "Caracterización, mezclas experimentales, ensayos y diseño de productos.",
       "need": "Laboratorio, moldes, trituración, transporte, equipos y profesionales.",
       "metrics": "Resistencia, absorción, durabilidad, contenido reciclado y cumplimiento técnico.",
@@ -768,7 +806,8 @@
         "iki",
         "bid",
         "gef",
-        "secop"
+        "secop",
+        "eref"
       ],
       "refs": [
         "Ecorecycle",
@@ -1029,9 +1068,194 @@
         "ruta": "assets/servicios.svg"
       },
       "resumen_corto": "Consultoría, gestión ambiental, SST, proyectos y cooperación con municipios y empresas."
+    },
+    {
+      "id": "reciclables",
+      "g": "ambiente",
+      "title": "Reciclables secos · Rutas y clasificación",
+      "state": "Línea institucional / piloto por formular",
+      "summary": "Papel, cartón, plástico, vidrio, metal, madera y textiles: recuperación, clasificación, acondicionamiento y comercialización diferenciada.",
+      "deliver": "Piloto de rutas selectivas, balance de materiales, trazabilidad y formación.",
+      "need": "Equipos de clasificación, pesaje, EPP y logística; verificar condiciones de operación.",
+      "metrics": "Toneladas por material, rechazo, calidad y costos por tonelada.",
+      "fs": [
+        "eref",
+        "gef",
+        "apc",
+        "bid",
+        "gg"
+      ],
+      "refs": [
+        "Ecorecycle"
+      ],
+      "img": null,
+      "visual": {
+        "tipo": "referencia conceptual institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/fotos/reciclables/carton.jpg",
+        "fallback": "assets/fotoreal/ambiente.webp",
+        "descripcion": "Imagen conceptual de la biblioteca ECORECYCLE"
+      },
+      "resumen_corto": "Papel, cartón, plástico, vidrio, metal, madera y textiles: recuperación, clasificación, acondicionamiento y comercialización diferenciada."
+    },
+    {
+      "id": "organicos",
+      "g": "ambiente",
+      "title": "Orgánicos · Compostaje y recuperación de nutrientes",
+      "state": "Línea institucional / piloto por formular",
+      "summary": "Separación en fuente, compostaje, lombricultura y evaluación de larvas BSF. Articulación con ECOGUÍA y control sanitario.",
+      "deliver": "Demostradores, evaluación de calidad y protocolo de operación.",
+      "need": "Área autorizada, insumos, monitoreo, equipos y bioseguridad.",
+      "metrics": "Balance de masa, estabilidad, calidad y reducción de rechazo.",
+      "fs": [
+        "eref",
+        "cfh",
+        "gef",
+        "fao",
+        "apc"
+      ],
+      "refs": [
+        "Ecorecycle"
+      ],
+      "img": null,
+      "visual": {
+        "tipo": "referencia conceptual institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecoaldeas/paquete-01/09_compostaje_controlado.jpg",
+        "fallback": "assets/fotoreal/ambiente.webp",
+        "descripcion": "Imagen conceptual de la biblioteca ECORECYCLE"
+      },
+      "resumen_corto": "Separación en fuente, compostaje, lombricultura y evaluación de larvas BSF. Articulación con ECOGUÍA y control sanitario."
+    },
+    {
+      "id": "aceites",
+      "g": "ambiente",
+      "title": "Aceites usados · Gestión y valorización",
+      "state": "Línea institucional / piloto por formular",
+      "summary": "Separar aceites vegetales de cocina y lubricantes minerales; recolección, almacenamiento seguro, trazabilidad y entrega a gestores habilitados. No afirmar autorización para residuos peligrosos.",
+      "deliver": "Piloto de segregación y cadena de custodia con gestores autorizados.",
+      "need": "Contenedores compatibles, prevención de derrames, transporte y acuerdos.",
+      "metrics": "Litros recuperados por corriente, incidentes y destino documentado.",
+      "fs": [
+        "eref",
+        "apc",
+        "bid",
+        "secop"
+      ],
+      "refs": [
+        "Ecorecycle"
+      ],
+      "img": null,
+      "visual": {
+        "tipo": "referencia conceptual institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/fotos/aceites/aceite-de-cocina-usado.jpg",
+        "fallback": "assets/fotoreal/ambiente.webp",
+        "descripcion": "Imagen conceptual de la biblioteca ECORECYCLE"
+      },
+      "resumen_corto": "Separar aceites vegetales de cocina y lubricantes minerales; recolección, almacenamiento seguro, trazabilidad y entrega a gestores habilitados. No afirmar autorización para residuos peligrosos."
+    },
+    {
+      "id": "llantas",
+      "g": "ambiente",
+      "title": "Llantas usadas · Recuperación de caucho",
+      "state": "Línea institucional / piloto por formular",
+      "summary": "Articulación con sistemas posconsumo, recuperación de componentes y evaluación de caucho granulado para aplicaciones técnicamente validadas.",
+      "deliver": "Rutas autorizadas y ensayos de productos secundarios.",
+      "need": "Alianzas posconsumo, equipos, almacenamiento, seguridad y laboratorio.",
+      "metrics": "Unidades y masa recuperada, trazabilidad y propiedades de muestras.",
+      "fs": [
+        "eref",
+        "minc",
+        "bid",
+        "apc"
+      ],
+      "refs": [
+        "Ecorecycle"
+      ],
+      "img": null,
+      "visual": {
+        "tipo": "referencia conceptual institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/fotos/llantas/granulado-de-caucho.jpg",
+        "fallback": "assets/fotoreal/ambiente.webp",
+        "descripcion": "Imagen conceptual de la biblioteca ECORECYCLE"
+      },
+      "resumen_corto": "Articulación con sistemas posconsumo, recuperación de componentes y evaluación de caucho granulado para aplicaciones técnicamente validadas."
+    },
+    {
+      "id": "raee",
+      "g": "ambiente",
+      "title": "RAEE y residuos especiales",
+      "state": "Línea institucional / piloto por formular",
+      "summary": "Separación segura, recuperación de equipos cuando proceda y entrega a sistemas posconsumo o gestores autorizados; no operar tratamientos peligrosos sin permisos.",
+      "deliver": "Inventario, logística diferenciada y trazabilidad.",
+      "need": "Acuerdos, protección de datos, seguridad eléctrica y manejo autorizado.",
+      "metrics": "Unidades por categoría y comprobantes de destino.",
+      "fs": [
+        "eref",
+        "apc",
+        "bid",
+        "secop"
+      ],
+      "refs": [
+        "Ecorecycle"
+      ],
+      "img": null,
+      "visual": {
+        "tipo": "referencia conceptual institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/fotos/raee/equipos-recuperables.jpg",
+        "fallback": "assets/fotoreal/ambiente.webp",
+        "descripcion": "Imagen conceptual de la biblioteca ECORECYCLE"
+      },
+      "resumen_corto": "Separación segura, recuperación de equipos cuando proceda y entrega a sistemas posconsumo o gestores autorizados; no operar tratamientos peligrosos sin permisos."
+    },
+    {
+      "id": "gestion-ambiental",
+      "g": "ambiental",
+      "title": "Gestión ambiental · Clima y biodiversidad",
+      "state": "Línea institucional / piloto por formular",
+      "summary": "Prevención de contaminación, educación ambiental, adaptación climática, restauración y soluciones basadas en la naturaleza. Conecta con aprovechamiento sin duplicar presupuesto.",
+      "deliver": "Diagnóstico territorial, piloto de restauración y seguimiento de indicadores.",
+      "need": "Predios o acuerdos, línea base, profesionales, permisos y participación comunitaria.",
+      "metrics": "Área intervenida, supervivencia vegetal, indicadores ambientales y participación.",
+      "fs": [
+        "iki",
+        "gef",
+        "cfh",
+        "apc",
+        "undp"
+      ],
+      "refs": [
+        "Ecorecycle"
+      ],
+      "img": null,
+      "visual": {
+        "tipo": "referencia conceptual institucional",
+        "ruta": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecoaldeas/paquete-02/05_compost_maduro_para_suelo.jpg",
+        "fallback": "assets/fotoreal/ambiente.webp",
+        "descripcion": "Imagen conceptual de la biblioteca ECORECYCLE"
+      },
+      "resumen_corto": "Prevención de contaminación, educación ambiental, adaptación climática, restauración y soluciones basadas en la naturaleza. Conecta con aprovechamiento sin duplicar presupuesto."
     }
   ],
   "programas": [
+    {
+      "id": "ambiente",
+      "nombre": "Aprovechamiento integral de residuos",
+      "meta_preliminar_cop": 400000000,
+      "resultado": "Rutas diferenciadas y pilotos para reciclables, orgánicos, aceites, llantas, RAEE y RCD; recuperación y trazabilidad",
+      "faltantes": "Línea base, permisos por corriente, contratos, gestores, cotizaciones y equipos",
+      "proyectos": [
+        "ecorecycle",
+        "ecobeneficios",
+        "recicle-cost",
+        "pet",
+        "rcd",
+        "reciclables",
+        "organicos",
+        "aceites",
+        "llantas",
+        "raee"
+      ],
+      "imagen": "assets/fotoreal/ambiente.webp"
+    },
     {
       "id": "salud",
       "nombre": "Salud y bioingeniería",
@@ -1089,27 +1313,12 @@
       "imagen": "assets/fotoreal/educacion.webp"
     },
     {
-      "id": "ambiente",
-      "nombre": "Economía circular",
-      "meta_preliminar_cop": 500000000,
-      "resultado": "Piloto de separación, trazabilidad y transformación de residuos",
-      "faltantes": "Línea base, permisos, costos y experiencia institucional",
-      "proyectos": [
-        "ecorecycle",
-        "ecobeneficios",
-        "recicle-cost",
-        "pet"
-      ],
-      "imagen": "assets/fotoreal/ambiente.webp"
-    },
-    {
       "id": "habitat",
       "nombre": "Construcción, vivienda y vías",
       "meta_preliminar_cop": 700000000,
       "resultado": "Laboratorio RCD, demostradores y diseño vial",
       "faltantes": "Ensayos, permisos, aliados; certificación SOMAC en expediente privado",
       "proyectos": [
-        "rcd",
         "mellis",
         "vivienda",
         "vias",
@@ -1141,6 +1350,17 @@
         "servicios"
       ],
       "imagen": "assets/fotoreal/social.webp"
+    },
+    {
+      "id": "ambiental",
+      "nombre": "Gestión ambiental, clima y biodiversidad",
+      "meta_preliminar_cop": 100000000,
+      "resultado": "Piloto de restauración y adaptación climática",
+      "faltantes": "Línea base, sitio, socios y evidencia",
+      "imagen": "assets/fotoreal/ambiente.webp",
+      "proyectos": [
+        "gestion-ambiental"
+      ]
     }
   ],
   "oportunidades": [
@@ -1159,7 +1379,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Hasta USD 40.000 por equipo ganador",
-      "multiples": "Confirmar reglas antes de inscribir otro equipo"
+      "multiples": "Confirmar reglas antes de inscribir otro equipo",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "Transform Health Colombia",
@@ -1174,7 +1395,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Hasta USD 300.000 por dos años",
-      "multiples": "Una propuesta de coordinación nacional"
+      "multiples": "Una propuesta de coordinación nacional",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "Mozilla Fellowship 2027",
@@ -1192,7 +1414,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "USD 125.000 independiente (100.000 estipendio + 25.000 proyecto)",
-      "multiples": "Beca personal; confirmar reglas de modalidad"
+      "multiples": "Beca personal; confirmar reglas de modalidad",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "Conservation, Food & Health Foundation",
@@ -1210,7 +1433,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Sin máximo fijo; normalmente USD 25.000–50.000/año",
-      "multiples": "Una propuesta por organización en 12 meses"
+      "multiples": "Una propuesta por organización en 12 meses",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "NLnet",
@@ -1226,7 +1450,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "EUR 5.000–50.000 según fondo",
-      "multiples": "No automatizar"
+      "multiples": "No automatizar",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "IKI Small Grants",
@@ -1246,13 +1471,14 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "EUR 60.000–200.000; no superar ingreso anual medio trienal",
-      "multiples": "Verificar bases; sin consorcio con transferencia a socios"
+      "multiples": "Verificar bases; sin consorcio con transferencia a socios",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "ARDC",
       "tipo": "Subvención",
       "cierre": "2027-01-15",
-      "estado": "Prioridad: consulta de encaje y propuesta",
+      "estado": "Consulta previa enviada",
       "proyectos": [
         "conectividad",
         "eco-med-ai",
@@ -1263,13 +1489,14 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Sin tope individual confirmado; según presupuesto justificado",
-      "multiples": "No confirmado; una propuesta integrada de inicio"
+      "multiples": "No confirmado; una propuesta integrada de inicio",
+      "canal": "Correo para consulta; portal para radicación"
     },
     {
       "nombre": "OpenAI Researcher Access",
       "tipo": "Créditos tecnológicos",
       "cierre": null,
-      "estado": "Preparar investigación elegible",
+      "estado": "Consulta previa del 26/11 enviada; formulario pendiente",
       "proyectos": [
         "eco-med-ai",
         "ecoagent",
@@ -1280,7 +1507,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Hasta USD 1.000 en créditos API",
-      "multiples": "Consultar reglas de cuenta y afiliación"
+      "multiples": "Consultar reglas de cuenta y afiliación",
+      "canal": "Portal"
     },
     {
       "nombre": "Sentient Foundation",
@@ -1297,7 +1525,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Por verificar en bases vigentes",
-      "multiples": "No confirmado; verificar antes de presentar otra solicitud"
+      "multiples": "No confirmado; verificar antes de presentar otra solicitud",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "Epic MegaGrants",
@@ -1314,7 +1543,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Por verificar en bases vigentes",
-      "multiples": "No confirmado; verificar antes de presentar otra solicitud"
+      "multiples": "No confirmado; verificar antes de presentar otra solicitud",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "The Pollination Project",
@@ -1330,7 +1560,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Por verificar en bases vigentes",
-      "multiples": "No confirmado; verificar antes de presentar otra solicitud"
+      "multiples": "No confirmado; verificar antes de presentar otra solicitud",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "Awesome Foundation",
@@ -1347,7 +1578,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "USD 1.000 habitual por capítulo",
-      "multiples": "Varios capítulos si se informa; sin duplicar gastos"
+      "multiples": "Varios capítulos si se informa; sin duplicar gastos",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "Hugging Face Community GPU",
@@ -1365,7 +1597,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Por verificar en bases vigentes",
-      "multiples": "No confirmado; verificar antes de presentar otra solicitud"
+      "multiples": "No confirmado; verificar antes de presentar otra solicitud",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "FID — Fondo de Innovación para el Desarrollo",
@@ -1384,7 +1617,8 @@
       "multiples": "Varias solicitudes posibles; normalmente no financia varias simultáneas",
       "accion": "Elegir innovación demostrada con teoría del cambio, medición de impacto y costo-efectividad. No financiar infraestructura por sí sola ni atención humanitaria urgente. IA permitida sin inventar datos.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "GlobalGiving — Pathway",
@@ -1401,7 +1635,8 @@
       "multiples": "Ingreso institucional; campañas después de aprobación",
       "accion": "Revisar correo de invitación y cuaderno de preparación; completar debida diligencia y traducciones. No repetir encuesta sin necesidad.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "DRK Foundation",
@@ -1414,7 +1649,179 @@
       "multiples": "No aplica",
       "accion": "Opera en África, Europa, India y Estados Unidos; no postular para operación exclusivamente colombiana.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "canal": "Portal o ruta oficial; verificar"
+    },
+    {
+      "nombre": "EREF Research Grants",
+      "tipo": "Subvención científica",
+      "cierre": "2027-05-01",
+      "estado": "Consulta previa enviada; siguiente ciclo según calendario oficial",
+      "proyectos": [
+        "ecorecycle",
+        "reciclables",
+        "organicos",
+        "rcd",
+        "aceites",
+        "llantas",
+        "raee"
+      ],
+      "url": "https://erefdn.org/research-grants/",
+      "monto": "Histórico USD 15.000 a más de 500.000; no tope garantizado",
+      "canal": "Correo para concepto; portal para prepropuesta",
+      "accion": "Modelos comparativos de procesos: aprobación previa con dos semanas de margen; PI cualificado y alcance transferible. Cierre 1/12 no perseguido.",
+      "multiples": "Hasta dos prepropuestas por PI por ronda.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "Japón KUSANONE",
+      "tipo": "Subvención no reembolsable",
+      "cierre": null,
+      "estado": "Recepción anual; expediente por completar",
+      "proyectos": [
+        "centro-comunitario",
+        "ecoguia",
+        "energia",
+        "vias",
+        "rescate"
+      ],
+      "url": "https://www.colombia.emb-japan.go.jp/itpr_es/cooperacionKUSANONE.html",
+      "monto": "En principio JPY 10 millones; hasta 25 millones según proyecto",
+      "canal": "Correo con carpeta Drive y formularios oficiales",
+      "accion": "Infraestructura/equipos comunitarios; excluye investigación, software, computación genérica, vivienda particular y proyectos productivos. Salud debe presentarla hospital receptor.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "Anthropic AI for Science",
+      "tipo": "Créditos tecnológicos",
+      "cierre": null,
+      "estado": "Programa identificado; elegibilidad de investigación pendiente",
+      "proyectos": [
+        "eco-med-ai",
+        "mahro",
+        "ecoblend",
+        "ecoagent"
+      ],
+      "url": "https://www.anthropic.com/news/expanding-support-for-scientists",
+      "monto": "Hasta USD 50.000 en créditos por proyecto; no efectivo",
+      "canal": "Formulario oficial",
+      "accion": "Protocolo de investigación con evidencia y afiliación comprobada; comprobar reglas y disponibilidad.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "Microsoft Azure para ONG",
+      "tipo": "Créditos tecnológicos",
+      "cierre": null,
+      "estado": "Validación de ONG pendiente",
+      "proyectos": [
+        "ecoagent",
+        "ecorecycle",
+        "eco-med-ai",
+        "sci"
+      ],
+      "url": "https://www.microsoft.com/en-us/nonprofits",
+      "monto": "USD 2.000 anuales en créditos Azure si aprobada",
+      "canal": "Portal",
+      "accion": "Validar ONG, controlar consumo y no activar servicios de pago sin autorización.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "Google for Nonprofits",
+      "tipo": "Apoyo tecnológico",
+      "cierre": null,
+      "estado": "Validación institucional pendiente",
+      "proyectos": [
+        "ecorecycle",
+        "ecoagent",
+        "ecoguia",
+        "prevencion-riesgo"
+      ],
+      "url": "https://www.google.com/nonprofits/",
+      "monto": "Herramientas y beneficios según producto",
+      "canal": "Portal",
+      "accion": "Validación Goodstack Colombia; evaluar créditos geoespaciales y Workspace.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "AWS Nonprofit Credit Program",
+      "tipo": "Créditos tecnológicos",
+      "cierre": null,
+      "estado": "Disponibilidad local pendiente",
+      "proyectos": [
+        "ecoagent",
+        "eco-med-ai",
+        "ecorecycle"
+      ],
+      "url": "https://aws.amazon.com/government-education/nonprofits/nonprofit-credit-program/",
+      "monto": "Hasta USD 5.000 promocionales según oferta y elegibilidad",
+      "canal": "TechSoup / portal",
+      "accion": "Confirmar monto y país antes de activar servicios; no asumir efectivo.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "OpenAI for Nonprofits",
+      "tipo": "Descuento",
+      "cierre": null,
+      "estado": "Validación pendiente",
+      "proyectos": [
+        "ecoagent",
+        "eco-med-ai",
+        "mahro"
+      ],
+      "url": "https://help.openai.com/en/articles/9359041-openai-for-nonprofits",
+      "monto": "Descuento de suscripción; no subvención",
+      "canal": "Portal",
+      "accion": "Verificar entidad y términos; no comprar sin aprobación.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "Google.org AI for Science",
+      "tipo": "Subvención científica",
+      "cierre": null,
+      "estado": "Ronda 2026 adjudicada; vigilar próxima edición",
+      "proyectos": [
+        "eco-med-ai",
+        "mahro",
+        "rcd"
+      ],
+      "url": "https://www.google.org/impact-challenges/ai-science/",
+      "monto": "Ronda 2026 cerrada; no monto por proyecto confirmado",
+      "canal": "Portal",
+      "accion": "Preparar alianza científica y evidencia para próxima convocatoria.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "NVIDIA Academic Grants",
+      "tipo": "Equipos / cómputo",
+      "cierre": null,
+      "estado": "No recibe nuevas solicitudes según página oficial",
+      "proyectos": [
+        "eco-med-ai",
+        "ecoblend",
+        "liber-anatomiae"
+      ],
+      "url": "https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/",
+      "monto": "Recursos de investigación según convocatoria",
+      "canal": "Portal académico",
+      "accion": "Preparar propuesta con profesor elegible; vigilar reapertura.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
     }
   ]
 }

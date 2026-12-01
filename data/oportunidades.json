@@ -16,7 +16,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Hasta USD 40.000 por equipo ganador",
-      "multiples": "Confirmar reglas antes de inscribir otro equipo"
+      "multiples": "Confirmar reglas antes de inscribir otro equipo",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "Transform Health Colombia",
@@ -31,7 +32,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Hasta USD 300.000 por dos años",
-      "multiples": "Una propuesta de coordinación nacional"
+      "multiples": "Una propuesta de coordinación nacional",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "Mozilla Fellowship 2027",
@@ -49,7 +51,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "USD 125.000 independiente (100.000 estipendio + 25.000 proyecto)",
-      "multiples": "Beca personal; confirmar reglas de modalidad"
+      "multiples": "Beca personal; confirmar reglas de modalidad",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "Conservation, Food & Health Foundation",
@@ -67,7 +70,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Sin máximo fijo; normalmente USD 25.000–50.000/año",
-      "multiples": "Una propuesta por organización en 12 meses"
+      "multiples": "Una propuesta por organización en 12 meses",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "NLnet",
@@ -83,7 +87,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "EUR 5.000–50.000 según fondo",
-      "multiples": "No automatizar"
+      "multiples": "No automatizar",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "IKI Small Grants",
@@ -103,13 +108,14 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "EUR 60.000–200.000; no superar ingreso anual medio trienal",
-      "multiples": "Verificar bases; sin consorcio con transferencia a socios"
+      "multiples": "Verificar bases; sin consorcio con transferencia a socios",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "ARDC",
       "tipo": "Subvención",
       "cierre": "2027-01-15",
-      "estado": "Prioridad: consulta de encaje y propuesta",
+      "estado": "Consulta previa enviada",
       "proyectos": [
         "conectividad",
         "eco-med-ai",
@@ -120,13 +126,14 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Sin tope individual confirmado; según presupuesto justificado",
-      "multiples": "No confirmado; una propuesta integrada de inicio"
+      "multiples": "No confirmado; una propuesta integrada de inicio",
+      "canal": "Correo para consulta; portal para radicación"
     },
     {
       "nombre": "OpenAI Researcher Access",
       "tipo": "Créditos tecnológicos",
       "cierre": null,
-      "estado": "Preparar investigación elegible",
+      "estado": "Consulta previa del 26/11 enviada; formulario pendiente",
       "proyectos": [
         "eco-med-ai",
         "ecoagent",
@@ -137,7 +144,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Hasta USD 1.000 en créditos API",
-      "multiples": "Consultar reglas de cuenta y afiliación"
+      "multiples": "Consultar reglas de cuenta y afiliación",
+      "canal": "Portal"
     },
     {
       "nombre": "Sentient Foundation",
@@ -154,7 +162,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Por verificar en bases vigentes",
-      "multiples": "No confirmado; verificar antes de presentar otra solicitud"
+      "multiples": "No confirmado; verificar antes de presentar otra solicitud",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "Epic MegaGrants",
@@ -171,7 +180,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Por verificar en bases vigentes",
-      "multiples": "No confirmado; verificar antes de presentar otra solicitud"
+      "multiples": "No confirmado; verificar antes de presentar otra solicitud",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "The Pollination Project",
@@ -187,7 +197,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Por verificar en bases vigentes",
-      "multiples": "No confirmado; verificar antes de presentar otra solicitud"
+      "multiples": "No confirmado; verificar antes de presentar otra solicitud",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "Awesome Foundation",
@@ -204,7 +215,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "USD 1.000 habitual por capítulo",
-      "multiples": "Varios capítulos si se informa; sin duplicar gastos"
+      "multiples": "Varios capítulos si se informa; sin duplicar gastos",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "Hugging Face Community GPU",
@@ -222,7 +234,8 @@
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Por verificar en bases vigentes",
-      "multiples": "No confirmado; verificar antes de presentar otra solicitud"
+      "multiples": "No confirmado; verificar antes de presentar otra solicitud",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "FID — Fondo de Innovación para el Desarrollo",
@@ -241,7 +254,8 @@
       "multiples": "Varias solicitudes posibles; normalmente no financia varias simultáneas",
       "accion": "Elegir innovación demostrada con teoría del cambio, medición de impacto y costo-efectividad. No financiar infraestructura por sí sola ni atención humanitaria urgente. IA permitida sin inventar datos.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "GlobalGiving — Pathway",
@@ -258,7 +272,8 @@
       "multiples": "Ingreso institucional; campañas después de aprobación",
       "accion": "Revisar correo de invitación y cuaderno de preparación; completar debida diligencia y traducciones. No repetir encuesta sin necesidad.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "canal": "Portal o ruta oficial; verificar"
     },
     {
       "nombre": "DRK Foundation",
@@ -271,7 +286,179 @@
       "multiples": "No aplica",
       "accion": "Opera en África, Europa, India y Estados Unidos; no postular para operación exclusivamente colombiana.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "canal": "Portal o ruta oficial; verificar"
+    },
+    {
+      "nombre": "EREF Research Grants",
+      "tipo": "Subvención científica",
+      "cierre": "2027-05-01",
+      "estado": "Consulta previa enviada; siguiente ciclo según calendario oficial",
+      "proyectos": [
+        "ecorecycle",
+        "reciclables",
+        "organicos",
+        "rcd",
+        "aceites",
+        "llantas",
+        "raee"
+      ],
+      "url": "https://erefdn.org/research-grants/",
+      "monto": "Histórico USD 15.000 a más de 500.000; no tope garantizado",
+      "canal": "Correo para concepto; portal para prepropuesta",
+      "accion": "Modelos comparativos de procesos: aprobación previa con dos semanas de margen; PI cualificado y alcance transferible. Cierre 1/12 no perseguido.",
+      "multiples": "Hasta dos prepropuestas por PI por ronda.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "Japón KUSANONE",
+      "tipo": "Subvención no reembolsable",
+      "cierre": null,
+      "estado": "Recepción anual; expediente por completar",
+      "proyectos": [
+        "centro-comunitario",
+        "ecoguia",
+        "energia",
+        "vias",
+        "rescate"
+      ],
+      "url": "https://www.colombia.emb-japan.go.jp/itpr_es/cooperacionKUSANONE.html",
+      "monto": "En principio JPY 10 millones; hasta 25 millones según proyecto",
+      "canal": "Correo con carpeta Drive y formularios oficiales",
+      "accion": "Infraestructura/equipos comunitarios; excluye investigación, software, computación genérica, vivienda particular y proyectos productivos. Salud debe presentarla hospital receptor.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "Anthropic AI for Science",
+      "tipo": "Créditos tecnológicos",
+      "cierre": null,
+      "estado": "Programa identificado; elegibilidad de investigación pendiente",
+      "proyectos": [
+        "eco-med-ai",
+        "mahro",
+        "ecoblend",
+        "ecoagent"
+      ],
+      "url": "https://www.anthropic.com/news/expanding-support-for-scientists",
+      "monto": "Hasta USD 50.000 en créditos por proyecto; no efectivo",
+      "canal": "Formulario oficial",
+      "accion": "Protocolo de investigación con evidencia y afiliación comprobada; comprobar reglas y disponibilidad.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "Microsoft Azure para ONG",
+      "tipo": "Créditos tecnológicos",
+      "cierre": null,
+      "estado": "Validación de ONG pendiente",
+      "proyectos": [
+        "ecoagent",
+        "ecorecycle",
+        "eco-med-ai",
+        "sci"
+      ],
+      "url": "https://www.microsoft.com/en-us/nonprofits",
+      "monto": "USD 2.000 anuales en créditos Azure si aprobada",
+      "canal": "Portal",
+      "accion": "Validar ONG, controlar consumo y no activar servicios de pago sin autorización.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "Google for Nonprofits",
+      "tipo": "Apoyo tecnológico",
+      "cierre": null,
+      "estado": "Validación institucional pendiente",
+      "proyectos": [
+        "ecorecycle",
+        "ecoagent",
+        "ecoguia",
+        "prevencion-riesgo"
+      ],
+      "url": "https://www.google.com/nonprofits/",
+      "monto": "Herramientas y beneficios según producto",
+      "canal": "Portal",
+      "accion": "Validación Goodstack Colombia; evaluar créditos geoespaciales y Workspace.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "AWS Nonprofit Credit Program",
+      "tipo": "Créditos tecnológicos",
+      "cierre": null,
+      "estado": "Disponibilidad local pendiente",
+      "proyectos": [
+        "ecoagent",
+        "eco-med-ai",
+        "ecorecycle"
+      ],
+      "url": "https://aws.amazon.com/government-education/nonprofits/nonprofit-credit-program/",
+      "monto": "Hasta USD 5.000 promocionales según oferta y elegibilidad",
+      "canal": "TechSoup / portal",
+      "accion": "Confirmar monto y país antes de activar servicios; no asumir efectivo.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "OpenAI for Nonprofits",
+      "tipo": "Descuento",
+      "cierre": null,
+      "estado": "Validación pendiente",
+      "proyectos": [
+        "ecoagent",
+        "eco-med-ai",
+        "mahro"
+      ],
+      "url": "https://help.openai.com/en/articles/9359041-openai-for-nonprofits",
+      "monto": "Descuento de suscripción; no subvención",
+      "canal": "Portal",
+      "accion": "Verificar entidad y términos; no comprar sin aprobación.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "Google.org AI for Science",
+      "tipo": "Subvención científica",
+      "cierre": null,
+      "estado": "Ronda 2026 adjudicada; vigilar próxima edición",
+      "proyectos": [
+        "eco-med-ai",
+        "mahro",
+        "rcd"
+      ],
+      "url": "https://www.google.org/impact-challenges/ai-science/",
+      "monto": "Ronda 2026 cerrada; no monto por proyecto confirmado",
+      "canal": "Portal",
+      "accion": "Preparar alianza científica y evidencia para próxima convocatoria.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "NVIDIA Academic Grants",
+      "tipo": "Equipos / cómputo",
+      "cierre": null,
+      "estado": "No recibe nuevas solicitudes según página oficial",
+      "proyectos": [
+        "eco-med-ai",
+        "ecoblend",
+        "liber-anatomiae"
+      ],
+      "url": "https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/",
+      "monto": "Recursos de investigación según convocatoria",
+      "canal": "Portal académico",
+      "accion": "Preparar propuesta con profesor elegible; vigilar reapertura.",
+      "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
     }
   ]
 }

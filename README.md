@@ -81,3 +81,7 @@ Cartera de 13 rutas, ocho programas de financiación, agenda y cabeceras visuale
 
 ## v1.3 — 01/12/2026
 Ocho imágenes WebP ya cargadas; cartera de 16 registros con montos, multiplicidad, condiciones y descartes. Presupuestos indicativos y rutas de alianzas; no cifras financieras certificadas.
+
+
+## v1.4 — 01/12/2026
+Aprovechamiento como eje fundacional, 36 proyectos y nueve programas; RCD vinculado a construcción; 25 registros de financiación; registro público de propuestas y expedientes privados. Sin afirmar radicaciones por consultas.
