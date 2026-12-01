@@ -1,7 +1,62 @@
 {
   "actualizado": "2026-12-01",
-  "alcance": "Registro público parcial inicial",
+  "alcance": "Registro público parcial; documentos exactos y comprobantes en Drive privado",
   "registros": [
+    {
+      "id": "EF-2026-AWESOME",
+      "fecha": "2026-11-30",
+      "fondo": "Awesome Foundation",
+      "proyecto": "ECOGUIA Rural Field School",
+      "estado": "Recepción confirmada",
+      "canal": "Portal",
+      "monto": "USD 1.000 solicitados",
+      "resumen": "Escuela rural de ocho semanas para 24 hogares, compostaje, restauración de suelo y uso eficiente del agua en Andalucía, Valle del Cauca.",
+      "siguiente": "Esperar evaluación del capítulo Conservation and Climate; no duplicar."
+    },
+    {
+      "id": "EF-2026-1201-FAL",
+      "fecha": "2026-12-01",
+      "fondo": "fal Research Grants",
+      "proyecto": "ECOBLEND",
+      "estado": "Postulación enviada; recepción pendiente",
+      "canal": "Correo oficial",
+      "monto": "150 horas GPU estimadas",
+      "resumen": "Piloto de investigación abierta 2D→3D para equipos de recursos limitados. No solicita efectivo.",
+      "siguiente": "Esperar confirmación y dimensionar cómputo."
+    },
+    {
+      "id": "EF-2026-1201-DATAPOINT",
+      "fecha": "2026-12-01",
+      "fondo": "Datapoint Research Grants",
+      "proyecto": "Ecoajedrez AR",
+      "estado": "Postulación enviada; recepción pendiente",
+      "canal": "Correo oficial",
+      "monto": "USD 5.000 en créditos solicitados",
+      "resumen": "Benchmark de imágenes sintéticas para juegos educativos, 3.000 evaluaciones humanas estimadas.",
+      "siguiente": "Esperar confirmación y precisar muestra y derechos de datos."
+    },
+    {
+      "id": "EF-2026-GLOBALGIVING",
+      "fecha": "2026-11-21",
+      "fondo": "GlobalGiving",
+      "proyecto": "Desarrollo institucional",
+      "estado": "Respuesta negativa a encuesta",
+      "canal": "Encuesta",
+      "monto": "Sin adjudicación",
+      "resumen": "La entidad indicó que actualmente no es una ruta adecuada para la organización.",
+      "siguiente": "Fortalecer captación y documentación; no repetir automáticamente."
+    },
+    {
+      "id": "EF-2026-POLLINATION",
+      "fecha": "2026-11-30",
+      "fondo": "The Pollination Project",
+      "proyecto": "Educación ambiental",
+      "estado": "Cerrada; elegibilidad pendiente",
+      "canal": "Portal / consulta por correo",
+      "monto": "USD 500 potenciales",
+      "resumen": "Respuesta oficial: no acepta postulaciones por correo; revisar incompatibilidad por agricultura animal.",
+      "siguiente": "Reapertura 01/01/2027; responder preguntas con veracidad."
+    },
     {
       "id": "EF-2026-1201-ARDC",
       "fecha": "2026-12-01",

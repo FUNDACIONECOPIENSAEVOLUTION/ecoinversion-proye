@@ -85,3 +85,7 @@ Ocho imágenes WebP ya cargadas; cartera de 16 registros con montos, multiplicid
 
 ## v1.4 — 01/12/2026
 Aprovechamiento como eje fundacional, 36 proyectos y nueve programas; RCD vinculado a construcción; 25 registros de financiación; registro público de propuestas y expedientes privados. Sin afirmar radicaciones por consultas.
+
+
+## v1.5 — 01/12/2026
+Conciliación de recepción Awesome, dos postulaciones por correo (fal y Datapoint), cartera ampliada a 30 registros y trazabilidad pública. GlobalGiving y Pollination actualizados según respuesta oficial.

@@ -1,5 +1,5 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "fecha": "2026-12-01",
   "publico": true,
   "nota": "Fichas de referencia. Fondos no verificados en tiempo real; estados no son certificaciones. Expedientes privados en Drive.",
@@ -258,6 +258,26 @@
     "googlescience": [
       "Google.org AI for Science",
       "https://www.google.org/impact-challenges/ai-science/"
+    ],
+    "fal": [
+      "fal Research Grants",
+      "https://fal.ai/grants"
+    ],
+    "datapoint": [
+      "Datapoint Research Grants",
+      "https://trydatapoint.com/grants/"
+    ],
+    "codex": [
+      "Codex for Open Source",
+      "https://developers.openai.com/community/codex-for-oss"
+    ],
+    "scotia": [
+      "ScotiaINSPIRA",
+      "https://www.scotiabank.com/corporate/es/principal/responsabilidad-e-impacto/scotiainspira/pautas-y-solicitud-de-financiamiento.html"
+    ],
+    "rspo": [
+      "RSPO Colombia",
+      "https://rspo.org/call-for-proposals-rspo-community-outreach-and-engagement-programme-phase-2-colombia/"
     ]
   },
   "proyectos": [
@@ -1550,13 +1570,13 @@
       "nombre": "The Pollination Project",
       "tipo": "Microdonación",
       "cierre": null,
-      "estado": "Reapertura por verificar",
+      "estado": "Cerrada; reapertura 01/01/2027; elegibilidad no confirmada",
       "proyectos": [
         "ecoguia",
         "centro-comunitario"
       ],
       "url": "https://thepollinationproject.smapply.us/",
-      "accion": "Revisar condiciones de voluntariado y presupuesto; no duplicar cuenta.",
+      "accion": "La entidad confirmó que no acepta solicitudes por correo y que los materiales sobre agricultura animal pueden afectar elegibilidad. Declarar actividades reales, no eludir requisitos.",
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "monto": "Por verificar en bases vigentes",
@@ -1567,16 +1587,16 @@
       "nombre": "Awesome Foundation",
       "tipo": "Microdonación",
       "cierre": null,
-      "estado": "Comprobar recibo anterior",
+      "estado": "Postulación recibida; evaluación pendiente",
       "proyectos": [
         "ecoguia",
         "ecobionica",
         "centro-comunitario"
       ],
       "url": "https://www.awesomefoundation.org/en/submissions/new",
-      "accion": "No reenviar misma propuesta hasta confirmar intento anterior. Seleccionar capítulo pertinente y declarar otras solicitudes.",
+      "accion": "ECOGUIA Rural Field School, USD 1.000, capítulo Conservation and Climate. No repetir la misma propuesta; esperar evaluación.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión",
+      "radicacion": "Recepción confirmada por correo 30/11/2026",
       "monto": "USD 1.000 habitual por capítulo",
       "multiples": "Varios capítulos si se informa; sin duplicar gastos",
       "canal": "Portal o ruta oficial; verificar"
@@ -1624,7 +1644,7 @@
       "nombre": "GlobalGiving — Pathway",
       "tipo": "Donaciones / plataforma",
       "cierre": null,
-      "estado": "Seguimiento de encuesta previa",
+      "estado": "Encuesta inicial: respuesta negativa",
       "proyectos": [
         "ecoguia",
         "ecobionica",
@@ -1633,7 +1653,7 @@
       "url": "https://support.globalgiving.org/hc/en-us/articles/39772852954132-How-can-a-nonprofit-join-GlobalGiving",
       "monto": "Donaciones variables, no grant garantizado",
       "multiples": "Ingreso institucional; campañas después de aprobación",
-      "accion": "Revisar correo de invitación y cuaderno de preparación; completar debida diligencia y traducciones. No repetir encuesta sin necesidad.",
+      "accion": "Fortalecer capacidad de captación, documentación y gobernanza antes de reconsiderar. No repetir encuesta sin cambios verificables.",
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión",
       "canal": "Portal o ruta oficial; verificar"
@@ -1820,6 +1840,89 @@
       "canal": "Portal académico",
       "accion": "Preparar propuesta con profesor elegible; vigilar reapertura.",
       "multiples": "Verificar bases antes de duplicar",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "fal Research Grants",
+      "tipo": "Créditos tecnológicos",
+      "cierre": null,
+      "estado": "Postulación enviada; recepción pendiente",
+      "proyectos": [
+        "ecoblend"
+      ],
+      "url": "https://fal.ai/grants",
+      "monto": "150 horas GPU estimadas; apoyo en especie",
+      "canal": "Correo oficial",
+      "accion": "Evaluar modelos abiertos 2D→3D, fidelidad, tamaño y latencia; esperar respuesta y dimensionar cómputo.",
+      "multiples": "Verificar términos antes de otra solicitud",
+      "revision": "2026-12-01",
+      "radicacion": "Enviada; recepción pendiente"
+    },
+    {
+      "nombre": "Datapoint Research Grants",
+      "tipo": "Créditos tecnológicos",
+      "cierre": null,
+      "estado": "Postulación enviada; recepción pendiente",
+      "proyectos": [
+        "ecoajedrez"
+      ],
+      "url": "https://trydatapoint.com/grants/",
+      "monto": "USD 5.000 en créditos solicitados",
+      "canal": "Correo oficial",
+      "accion": "Benchmark de legibilidad de imágenes de juegos educativos; 3.000 juicios estimados, sin datos personales. Esperar respuesta.",
+      "multiples": "Verificar términos antes de otra solicitud",
+      "revision": "2026-12-01",
+      "radicacion": "Enviada; recepción pendiente"
+    },
+    {
+      "nombre": "Codex for Open Source",
+      "tipo": "Créditos tecnológicos",
+      "cierre": null,
+      "estado": "Ruta identificada; solicitud pendiente",
+      "proyectos": [
+        "ecoblend",
+        "ecoagent"
+      ],
+      "url": "https://developers.openai.com/community/codex-for-oss",
+      "monto": "6 meses de ChatGPT Pro con Codex; créditos y seguridad sujetos a aprobación",
+      "canal": "Formulario oficial",
+      "accion": "EcoBlend tiene licencia MIT; verificar criterios de mantenimiento y uso real. ECOAGENT sin licencia detectada por API: revisar antes de proponerlo. No afirmar uso masivo.",
+      "multiples": "Verificar términos antes de otra solicitud",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "ScotiaINSPIRA",
+      "tipo": "Subvención",
+      "cierre": null,
+      "estado": "Pendiente: estados financieros",
+      "proyectos": [
+        "centro-comunitario",
+        "ecoguia",
+        "reciclables"
+      ],
+      "url": "https://www.scotiabank.com/corporate/es/principal/responsabilidad-e-impacto/scotiainspira/pautas-y-solicitud-de-financiamiento.html",
+      "monto": "Monto por evaluar",
+      "canal": "Formulario; no correspondencia",
+      "accion": "Exige historial de resultados, impacto medible, gobierno y estados financieros actualizados. No radicar sin anexos.",
+      "multiples": "Verificar términos antes de otra solicitud",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada"
+    },
+    {
+      "nombre": "RSPO Colombia fase 2",
+      "tipo": "Subvención",
+      "cierre": "2026-12-18",
+      "estado": "No priorizar sin socio especializado",
+      "proyectos": [
+        "gestion-ambiental"
+      ],
+      "url": "https://rspo.org/call-for-proposals-rspo-community-outreach-and-engagement-programme-phase-2-colombia/",
+      "monto": "USD 200.000 indicativos",
+      "canal": "Expresión de interés según bases",
+      "accion": "Cierre 18/12/2026; exige trayectoria territorial en palma, derechos laborales/humanos, diálogo y equipo bilingüe. No acreditar experiencia inexistente.",
+      "multiples": "Verificar términos antes de otra solicitud",
       "revision": "2026-12-01",
       "radicacion": "No confirmada"
     }
