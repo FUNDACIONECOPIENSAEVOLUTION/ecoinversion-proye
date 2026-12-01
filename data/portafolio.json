@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "fecha": "2026-11-30",
+  "version": "1.2",
+  "fecha": "2026-12-01",
   "publico": true,
   "nota": "Fichas de referencia. Fondos no verificados en tiempo real; estados no son certificaciones. Expedientes privados en Drive.",
   "lineas": {
@@ -1029,6 +1029,309 @@
         "ruta": "assets/servicios.svg"
       },
       "resumen_corto": "Consultoría, gestión ambiental, SST, proyectos y cooperación con municipios y empresas."
+    }
+  ],
+  "programas": [
+    {
+      "id": "salud",
+      "nombre": "Salud y bioingeniería",
+      "meta_preliminar_cop": 600000000,
+      "resultado": "Teleasistencia sincronizada, simulación y prótesis de banco",
+      "faltantes": "Ética, equipo clínico, GPU, precisión y pruebas con maniquíes",
+      "proyectos": [
+        "eco-med-ai",
+        "ecobionica",
+        "liber-anatomiae"
+      ]
+    },
+    {
+      "id": "riesgo",
+      "nombre": "Gestión del riesgo y emergencias",
+      "meta_preliminar_cop": 350000000,
+      "resultado": "Piloto MAHRO–SCI, prevención y evaluación de daños",
+      "faltantes": "Aliados de socorro, simulacros, municipios y métricas",
+      "proyectos": [
+        "mahro",
+        "sci",
+        "rescate",
+        "sieviv",
+        "prevencion-riesgo"
+      ]
+    },
+    {
+      "id": "ia",
+      "nombre": "IA y conectividad",
+      "meta_preliminar_cop": 300000000,
+      "resultado": "Modelos locales, software abierto y comunicaciones resilientes",
+      "faltantes": "Licencias, pruebas, seguridad, hardware y conectividad",
+      "proyectos": [
+        "ecoagent",
+        "ecoblend",
+        "ecomobile",
+        "conectividad"
+      ]
+    },
+    {
+      "id": "educacion",
+      "nombre": "Educación y videojuegos",
+      "meta_preliminar_cop": 150000000,
+      "resultado": "Demos jugables, libros y contenidos accesibles",
+      "faltantes": "Titularidad de activos, pruebas móviles y evaluación educativa",
+      "proyectos": [
+        "ecoajedrez",
+        "3line-ar",
+        "aula-virtual",
+        "libros-interactivos"
+      ]
+    },
+    {
+      "id": "ambiente",
+      "nombre": "Economía circular",
+      "meta_preliminar_cop": 500000000,
+      "resultado": "Piloto de separación, trazabilidad y transformación de residuos",
+      "faltantes": "Línea base, permisos, costos y experiencia institucional",
+      "proyectos": [
+        "ecorecycle",
+        "ecobeneficios",
+        "recicle-cost",
+        "pet"
+      ]
+    },
+    {
+      "id": "habitat",
+      "nombre": "Construcción, vivienda y vías",
+      "meta_preliminar_cop": 700000000,
+      "resultado": "Laboratorio RCD, demostradores y diseño vial",
+      "faltantes": "Ensayos, permisos, aliados; certificación SOMAC en expediente privado",
+      "proyectos": [
+        "rcd",
+        "mellis",
+        "vivienda",
+        "vias",
+        "energia"
+      ]
+    },
+    {
+      "id": "rural",
+      "nombre": "Agricultura y desarrollo rural",
+      "meta_preliminar_cop": 350000000,
+      "resultado": "Escuela de campo y ecogranja, transformación agroalimentaria",
+      "faltantes": "Predio autorizado, diagnóstico, agua, bioseguridad y aliados",
+      "proyectos": [
+        "ecoguia",
+        "ecocia",
+        "miel"
+      ]
+    },
+    {
+      "id": "social",
+      "nombre": "Desarrollo social",
+      "meta_preliminar_cop": 150000000,
+      "resultado": "Centro tecnológico y formación comunitaria",
+      "faltantes": "Presupuesto de operación, beneficiarios y aliados",
+      "proyectos": [
+        "centro-comunitario",
+        "servicios"
+      ]
+    }
+  ],
+  "oportunidades": [
+    {
+      "nombre": "IEEE + PNUD · GenAI for Good Cities",
+      "tipo": "Concurso",
+      "cierre": "2026-12-13",
+      "estado": "Encaje condicionado",
+      "proyectos": [
+        "ecoagent",
+        "prevencion-riesgo",
+        "ecobeneficios"
+      ],
+      "url": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
+      "accion": "Equipo de personas; seleccionar caso municipal específico de Europa o Asia Central. No postular propuesta rural genérica.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "Transform Health Colombia",
+      "tipo": "Cooperación",
+      "cierre": "2026-12-15",
+      "estado": "Solo con capacidad institucional",
+      "proyectos": [
+        "eco-med-ai"
+      ],
+      "url": "https://transformhealthcoalition.org/opportunities/",
+      "accion": "Coordinación de coalición nacional, no subvención genérica de telemedicina. Verificar requisitos y socios.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "Mozilla Fellowship 2027",
+      "tipo": "Beca individual",
+      "cierre": "2026-12-17",
+      "estado": "Carta de intención; elegibilidad pendiente",
+      "proyectos": [
+        "eco-med-ai",
+        "ecoagent",
+        "ecomobile",
+        "conectividad"
+      ],
+      "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+      "accion": "Revisar modalidad, dedicación y prioridades temáticas; estipendio personal no es ingreso de la Fundación.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "Conservation, Food & Health Foundation",
+      "tipo": "Subvención",
+      "cierre": "2026-12-22",
+      "estado": "Concepto inicial",
+      "proyectos": [
+        "ecoguia",
+        "miel",
+        "ecocia",
+        "ecorecycle"
+      ],
+      "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+      "accion": "Preparar concepto en inglés, población beneficiaria, indicadores y presupuesto.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "NLnet",
+      "tipo": "Subvención",
+      "cierre": "2027-01-03",
+      "estado": "No priorizar; restricciones IA",
+      "proyectos": [
+        "ecoagent",
+        "ecoblend"
+      ],
+      "url": "https://nlnet.nl/propose/",
+      "accion": "Revisar política de IA y licencias; no automatizar propuestas incompatibles.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "IKI Small Grants",
+      "tipo": "Subvención",
+      "cierre": "2027-01-08",
+      "estado": "Registro; elegibilidad financiera pendiente",
+      "proyectos": [
+        "ecorecycle",
+        "pet",
+        "prevencion-riesgo",
+        "ecoguia",
+        "miel",
+        "energia"
+      ],
+      "url": "https://iki-small-grants.de/funding/",
+      "accion": "EUR 60.000–200.000 sujetos a ingresos; media anual EUR 60.000–500.000. Verificar tres años de cuentas; propuesta hasta 16/03/2027 para elegibles.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "ARDC",
+      "tipo": "Subvención",
+      "cierre": "2027-01-15",
+      "estado": "Encaje condicionado",
+      "proyectos": [
+        "conectividad",
+        "eco-med-ai",
+        "rescate"
+      ],
+      "url": "https://grants.ardc.net/",
+      "accion": "Radioafición y comunicaciones digitales abiertas; piloto con datos sintéticos, canales autorizados y licencias.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "OpenAI Researcher Access",
+      "tipo": "Créditos tecnológicos",
+      "cierre": null,
+      "estado": "Recepción identificada; elegibilidad pendiente",
+      "proyectos": [
+        "eco-med-ai",
+        "ecoagent",
+        "ecomobile"
+      ],
+      "url": "https://openai.com/form/researcher-access-program/",
+      "accion": "Hasta USD 1.000 en créditos API, no efectivo; investigación de seguridad y fiabilidad, no operación general.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "Sentient Foundation",
+      "tipo": "Subvención / inversión",
+      "cierre": null,
+      "estado": "Términos por verificar",
+      "proyectos": [
+        "ecoagent",
+        "ecomobile",
+        "ecoblend"
+      ],
+      "url": "https://sentient.foundation/grants",
+      "accion": "Separar subvención de inversión; confirmar licencia y requisitos.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "Epic MegaGrants",
+      "tipo": "Subvención creativa",
+      "cierre": null,
+      "estado": "Próxima ronda por verificar",
+      "proyectos": [
+        "ecoajedrez",
+        "3line-ar",
+        "libros-interactivos"
+      ],
+      "url": "https://www.unrealengine.com/en-US/megagrants",
+      "accion": "Preparar demo, comprobar tecnología elegible y calendario.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "The Pollination Project",
+      "tipo": "Microdonación",
+      "cierre": null,
+      "estado": "Reapertura por verificar",
+      "proyectos": [
+        "ecoguia",
+        "centro-comunitario"
+      ],
+      "url": "https://thepollinationproject.smapply.us/",
+      "accion": "Revisar condiciones de voluntariado y presupuesto; no duplicar cuenta.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "Awesome Foundation",
+      "tipo": "Microdonación",
+      "cierre": null,
+      "estado": "Seguimiento de intento anterior",
+      "proyectos": [
+        "ecoguia",
+        "ecobionica",
+        "centro-comunitario"
+      ],
+      "url": "https://www.awesomefoundation.org/en/submissions/new",
+      "accion": "Intento anterior sin comprobante; revisar antes de duplicar.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "Hugging Face Community GPU",
+      "tipo": "Créditos tecnológicos",
+      "cierre": null,
+      "estado": "Disponibilidad por verificar",
+      "proyectos": [
+        "eco-med-ai",
+        "ecoblend",
+        "liber-anatomiae",
+        "ecoagent"
+      ],
+      "url": "https://huggingface.co/docs/hub/spaces-gpus",
+      "accion": "Preparar demostrador reproducible con datos sintéticos; GPU en especie.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
     }
   ]
 }

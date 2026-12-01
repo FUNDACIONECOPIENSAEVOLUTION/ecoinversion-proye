@@ -73,3 +73,7 @@ Repositorios de terceros, proyectos comerciales independientes y desarrollos fin
 
 ## Actualización visual 1.1
 Portada agrupada por ocho líneas, navegación directa, buscador, filtros, imágenes de repositorios institucionales con respaldo SVG, 30 fichas con impresión y página de créditos. Ver [sitio publicado](https://fundacionecopiensaevolution.github.io/ecoinversion-proye/) y [procedencia visual](creditos.html). Se preserva la estructura de datos y no se afirma que las imágenes sean pruebas de ejecución.
+
+
+## v1.2 — 01/12/2026
+Cartera de 13 rutas, ocho programas de financiación, agenda y cabeceras visuales. Imágenes WebP temáticas pendientes de cargar; respaldo institucional existente. [Oportunidades](data/oportunidades.json).
