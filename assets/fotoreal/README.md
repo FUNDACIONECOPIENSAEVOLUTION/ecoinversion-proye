@@ -1,2 +1,2 @@
-# Imágenes conceptuales
-Subir salud.webp, riesgo.webp, ia.webp, educacion.webp, ambiente.webp, habitat.webp, rural.webp y social.webp. El sitio las detecta automáticamente; utiliza referencias existentes si no están disponibles. No son evidencia de ejecución.
+# Imágenes conceptuales de los programas
+Ocho WebP cargadas. Se utilizan como ilustraciones generadas, no como evidencia de instalaciones ni resultados ejecutados.

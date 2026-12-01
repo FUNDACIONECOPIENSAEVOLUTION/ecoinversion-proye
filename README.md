@@ -77,3 +77,7 @@ Portada agrupada por ocho líneas, navegación directa, buscador, filtros, imág
 
 ## v1.2 — 01/12/2026
 Cartera de 13 rutas, ocho programas de financiación, agenda y cabeceras visuales. Imágenes WebP temáticas pendientes de cargar; respaldo institucional existente. [Oportunidades](data/oportunidades.json).
+
+
+## v1.3 — 01/12/2026
+Ocho imágenes WebP ya cargadas; cartera de 16 registros con montos, multiplicidad, condiciones y descartes. Presupuestos indicativos y rutas de alianzas; no cifras financieras certificadas.

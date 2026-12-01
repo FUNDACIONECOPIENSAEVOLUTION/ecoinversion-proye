@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "fecha": "2026-12-01",
   "publico": true,
   "nota": "Fichas de referencia. Fondos no verificados en tiempo real; estados no son certificaciones. Expedientes privados en Drive.",
@@ -1042,7 +1042,8 @@
         "eco-med-ai",
         "ecobionica",
         "liber-anatomiae"
-      ]
+      ],
+      "imagen": "assets/fotoreal/salud.webp"
     },
     {
       "id": "riesgo",
@@ -1056,7 +1057,8 @@
         "rescate",
         "sieviv",
         "prevencion-riesgo"
-      ]
+      ],
+      "imagen": "assets/fotoreal/riesgo.webp"
     },
     {
       "id": "ia",
@@ -1069,7 +1071,8 @@
         "ecoblend",
         "ecomobile",
         "conectividad"
-      ]
+      ],
+      "imagen": "assets/fotoreal/ia.webp"
     },
     {
       "id": "educacion",
@@ -1082,7 +1085,8 @@
         "3line-ar",
         "aula-virtual",
         "libros-interactivos"
-      ]
+      ],
+      "imagen": "assets/fotoreal/educacion.webp"
     },
     {
       "id": "ambiente",
@@ -1095,7 +1099,8 @@
         "ecobeneficios",
         "recicle-cost",
         "pet"
-      ]
+      ],
+      "imagen": "assets/fotoreal/ambiente.webp"
     },
     {
       "id": "habitat",
@@ -1109,7 +1114,8 @@
         "vivienda",
         "vias",
         "energia"
-      ]
+      ],
+      "imagen": "assets/fotoreal/habitat.webp"
     },
     {
       "id": "rural",
@@ -1121,7 +1127,8 @@
         "ecoguia",
         "ecocia",
         "miel"
-      ]
+      ],
+      "imagen": "assets/fotoreal/rural.webp"
     },
     {
       "id": "social",
@@ -1132,7 +1139,8 @@
       "proyectos": [
         "centro-comunitario",
         "servicios"
-      ]
+      ],
+      "imagen": "assets/fotoreal/social.webp"
     }
   ],
   "oportunidades": [
@@ -1140,35 +1148,39 @@
       "nombre": "IEEE + PNUD · GenAI for Good Cities",
       "tipo": "Concurso",
       "cierre": "2026-12-13",
-      "estado": "Encaje condicionado",
+      "estado": "Abierta: equipo y caso pendientes",
       "proyectos": [
         "ecoagent",
         "prevencion-riesgo",
         "ecobeneficios"
       ],
       "url": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
-      "accion": "Equipo de personas; seleccionar caso municipal específico de Europa o Asia Central. No postular propuesta rural genérica.",
+      "accion": "Personas (mínimo dos); casos Pristina, Rivne y Skopje; GENIE AI, código abierto y doble envío narrativo/técnico. La Fundación no es elegible como equipo jurídico.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "monto": "Hasta USD 40.000 por equipo ganador",
+      "multiples": "Confirmar reglas antes de inscribir otro equipo"
     },
     {
       "nombre": "Transform Health Colombia",
       "tipo": "Cooperación",
       "cierre": "2026-12-15",
-      "estado": "Solo con capacidad institucional",
+      "estado": "Bloqueada: auditoría y capacidad de coalición",
       "proyectos": [
         "eco-med-ai"
       ],
       "url": "https://transformhealthcoalition.org/opportunities/",
-      "accion": "Coordinación de coalición nacional, no subvención genérica de telemedicina. Verificar requisitos y socios.",
+      "accion": "Exige estados auditados últimos dos años, carta bancaria, política adquisiciones y experiencia en salud digital. Solo alianza elegible o no postular; no presentar software como coalición.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "monto": "Hasta USD 300.000 por dos años",
+      "multiples": "Una propuesta de coordinación nacional"
     },
     {
       "nombre": "Mozilla Fellowship 2027",
       "tipo": "Beca individual",
       "cierre": "2026-12-17",
-      "estado": "Carta de intención; elegibilidad pendiente",
+      "estado": "Prioridad: carta de intención individual",
       "proyectos": [
         "eco-med-ai",
         "ecoagent",
@@ -1176,15 +1188,17 @@
         "conectividad"
       ],
       "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
-      "accion": "Revisar modalidad, dedicación y prioridades temáticas; estipendio personal no es ingreso de la Fundación.",
+      "accion": "IA soberana y tecnología accesible: propuesta personal sobre teleasistencia rural segura; verificar disponibilidad de 12 meses desde junio de 2027, no comprometer alianzas sin respaldo.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "monto": "USD 125.000 independiente (100.000 estipendio + 25.000 proyecto)",
+      "multiples": "Beca personal; confirmar reglas de modalidad"
     },
     {
       "nombre": "Conservation, Food & Health Foundation",
       "tipo": "Subvención",
       "cierre": "2026-12-22",
-      "estado": "Concepto inicial",
+      "estado": "Prioridad: concepto en inglés",
       "proyectos": [
         "ecoguia",
         "miel",
@@ -1192,29 +1206,33 @@
         "ecorecycle"
       ],
       "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
-      "accion": "Preparar concepto en inglés, población beneficiaria, indicadores y presupuesto.",
+      "accion": "ECOGUÍA: integrar alimentación, apicultura y capacitación. Presupuesto orientativo USD 40.000/12 meses; sin construcción, operación general ni costos anteriores. Verificar evidencia de trayectoria y no duplicación.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "monto": "Sin máximo fijo; normalmente USD 25.000–50.000/año",
+      "multiples": "Una propuesta por organización en 12 meses"
     },
     {
       "nombre": "NLnet",
       "tipo": "Subvención",
       "cierre": "2027-01-03",
-      "estado": "No priorizar; restricciones IA",
+      "estado": "No priorizar: política IA",
       "proyectos": [
         "ecoagent",
         "ecoblend"
       ],
       "url": "https://nlnet.nl/propose/",
-      "accion": "Revisar política de IA y licencias; no automatizar propuestas incompatibles.",
+      "accion": "Revisar política de IA y licencias antes de presentar cualquier propuesta.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "monto": "EUR 5.000–50.000 según fondo",
+      "multiples": "No automatizar"
     },
     {
       "nombre": "IKI Small Grants",
       "tipo": "Subvención",
       "cierre": "2027-01-08",
-      "estado": "Registro; elegibilidad financiera pendiente",
+      "estado": "Bloqueada por elegibilidad financiera",
       "proyectos": [
         "ecorecycle",
         "pet",
@@ -1224,39 +1242,45 @@
         "energia"
       ],
       "url": "https://iki-small-grants.de/funding/",
-      "accion": "EUR 60.000–200.000 sujetos a ingresos; media anual EUR 60.000–500.000. Verificar tres años de cuentas; propuesta hasta 16/03/2027 para elegibles.",
+      "accion": "Convocatoria 8: soluciones basadas en la naturaleza, no planta de reciclaje genérica. Media de ingresos EUR 60.000–500.000, personal contable, software contable, registro 8 de enero; propuesta 16 marzo si elegible, comienzo 2028. No declarar cifras ficticias.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "monto": "EUR 60.000–200.000; no superar ingreso anual medio trienal",
+      "multiples": "Verificar bases; sin consorcio con transferencia a socios"
     },
     {
       "nombre": "ARDC",
       "tipo": "Subvención",
       "cierre": "2027-01-15",
-      "estado": "Encaje condicionado",
+      "estado": "Prioridad: consulta de encaje y propuesta",
       "proyectos": [
         "conectividad",
         "eco-med-ai",
         "rescate"
       ],
       "url": "https://grants.ardc.net/",
-      "accion": "Radioafición y comunicaciones digitales abiertas; piloto con datos sintéticos, canales autorizados y licencias.",
+      "accion": "Comunicaciones digitales abiertas para aprendizaje y emergencias. Piloto con datos sintéticos; radioafición no es canal de datos clínicos privados. Presupuesto interno orientativo USD 30.000; obtener cotizaciones y cartas de apoyo. giving@ardc.net.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "monto": "Sin tope individual confirmado; según presupuesto justificado",
+      "multiples": "No confirmado; una propuesta integrada de inicio"
     },
     {
       "nombre": "OpenAI Researcher Access",
       "tipo": "Créditos tecnológicos",
       "cierre": null,
-      "estado": "Recepción identificada; elegibilidad pendiente",
+      "estado": "Preparar investigación elegible",
       "proyectos": [
         "eco-med-ai",
         "ecoagent",
         "ecomobile"
       ],
-      "url": "https://openai.com/form/researcher-access-program/",
-      "accion": "Hasta USD 1.000 en créditos API, no efectivo; investigación de seguridad y fiabilidad, no operación general.",
+      "url": "https://grants.openai.com/prog/openai_researcher_access_program/",
+      "accion": "Créditos, no dinero; verificar solicitud anterior y afiliación real; estudiar seguridad, fidelidad y latencia del modelo sincronizado.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "monto": "Hasta USD 1.000 en créditos API",
+      "multiples": "Consultar reglas de cuenta y afiliación"
     },
     {
       "nombre": "Sentient Foundation",
@@ -1271,7 +1295,9 @@
       "url": "https://sentient.foundation/grants",
       "accion": "Separar subvención de inversión; confirmar licencia y requisitos.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "monto": "Por verificar en bases vigentes",
+      "multiples": "No confirmado; verificar antes de presentar otra solicitud"
     },
     {
       "nombre": "Epic MegaGrants",
@@ -1286,7 +1312,9 @@
       "url": "https://www.unrealengine.com/en-US/megagrants",
       "accion": "Preparar demo, comprobar tecnología elegible y calendario.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "monto": "Por verificar en bases vigentes",
+      "multiples": "No confirmado; verificar antes de presentar otra solicitud"
     },
     {
       "nombre": "The Pollination Project",
@@ -1300,22 +1328,26 @@
       "url": "https://thepollinationproject.smapply.us/",
       "accion": "Revisar condiciones de voluntariado y presupuesto; no duplicar cuenta.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "monto": "Por verificar en bases vigentes",
+      "multiples": "No confirmado; verificar antes de presentar otra solicitud"
     },
     {
       "nombre": "Awesome Foundation",
       "tipo": "Microdonación",
       "cierre": null,
-      "estado": "Seguimiento de intento anterior",
+      "estado": "Comprobar recibo anterior",
       "proyectos": [
         "ecoguia",
         "ecobionica",
         "centro-comunitario"
       ],
       "url": "https://www.awesomefoundation.org/en/submissions/new",
-      "accion": "Intento anterior sin comprobante; revisar antes de duplicar.",
+      "accion": "No reenviar misma propuesta hasta confirmar intento anterior. Seleccionar capítulo pertinente y declarar otras solicitudes.",
       "revision": "2026-12-01",
-      "radicacion": "No confirmada en esta revisión"
+      "radicacion": "No confirmada en esta revisión",
+      "monto": "USD 1.000 habitual por capítulo",
+      "multiples": "Varios capítulos si se informa; sin duplicar gastos"
     },
     {
       "nombre": "Hugging Face Community GPU",
@@ -1330,6 +1362,57 @@
       ],
       "url": "https://huggingface.co/docs/hub/spaces-gpus",
       "accion": "Preparar demostrador reproducible con datos sintéticos; GPU en especie.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión",
+      "monto": "Por verificar en bases vigentes",
+      "multiples": "No confirmado; verificar antes de presentar otra solicitud"
+    },
+    {
+      "nombre": "FID — Fondo de Innovación para el Desarrollo",
+      "tipo": "Subvención",
+      "cierre": null,
+      "estado": "Abierta: piloto exige prototipo previo",
+      "proyectos": [
+        "ecorecycle",
+        "ecoguia",
+        "rcd",
+        "prevencion-riesgo",
+        "eco-med-ai"
+      ],
+      "url": "https://fundinnovation.wiin.io/en/applications/application?page-section=apply-now",
+      "monto": "Piloto hasta EUR 200.000; preparación hasta EUR 50.000 reabre en 2027",
+      "multiples": "Varias solicitudes posibles; normalmente no financia varias simultáneas",
+      "accion": "Elegir innovación demostrada con teoría del cambio, medición de impacto y costo-efectividad. No financiar infraestructura por sí sola ni atención humanitaria urgente. IA permitida sin inventar datos.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "GlobalGiving — Pathway",
+      "tipo": "Donaciones / plataforma",
+      "cierre": null,
+      "estado": "Seguimiento de encuesta previa",
+      "proyectos": [
+        "ecoguia",
+        "ecobionica",
+        "centro-comunitario"
+      ],
+      "url": "https://support.globalgiving.org/hc/en-us/articles/39772852954132-How-can-a-nonprofit-join-GlobalGiving",
+      "monto": "Donaciones variables, no grant garantizado",
+      "multiples": "Ingreso institucional; campañas después de aprobación",
+      "accion": "Revisar correo de invitación y cuaderno de preparación; completar debida diligencia y traducciones. No repetir encuesta sin necesidad.",
+      "revision": "2026-12-01",
+      "radicacion": "No confirmada en esta revisión"
+    },
+    {
+      "nombre": "DRK Foundation",
+      "tipo": "Subvención / inversión",
+      "cierre": null,
+      "estado": "Descartada: geografía no elegible",
+      "proyectos": [],
+      "url": "https://www.drkfoundation.org/apply/faq/",
+      "monto": "Hasta USD 300.000 para entidades elegibles",
+      "multiples": "No aplica",
+      "accion": "Opera en África, Europa, India y Estados Unidos; no postular para operación exclusivamente colombiana.",
       "revision": "2026-12-01",
       "radicacion": "No confirmada en esta revisión"
     }
