@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-01",
-  "alcance": "Registro público parcial; documentos exactos y comprobantes en Drive privado",
+  "actualizado": "2026-12-06",
+  "alcance": "Registro público parcial de ECOFUND. Los soportes de radicación, presupuestos institucionales y adjudicaciones se concilian en el control privado. Envío o recepción no equivale a aprobación ni a recursos recibidos.",
   "registros": [
     {
       "id": "EB-2026-1201-01",
@@ -19,11 +19,11 @@
       "fecha": "2026-12-01",
       "fondo": "SparkFun",
       "proyecto": "ECOBIONICA",
-      "estado": "Solicitud de apoyo enviada; recepción pendiente",
+      "estado": "Respuesta negativa de patrocinio",
       "canal": "Correo",
       "monto": "Dos kits educativos",
       "resumen": "Sensores, microcontroladores y talleres de electrónica inclusiva.",
-      "siguiente": "Esperar respuesta; confirmar elegibilidad, alcance, condiciones y costos de entrega.",
+      "siguiente": "No duplicar la solicitud de patrocinio; considerar otras vías de formación.",
       "url": "https://www.sparkfun.com/education"
     },
     {
@@ -67,11 +67,11 @@
       "fecha": "2026-12-01",
       "fondo": "JLCPCB",
       "proyecto": "ECOBIONICA",
-      "estado": "Solicitud de apoyo enviada; recepción pendiente",
+      "estado": "Respuesta a consulta; formulario pendiente",
       "canal": "Correo",
       "monto": "Crédito de fabricación",
       "resumen": "Consulta de ruta de patrocinio para instrumento de medición independiente.",
-      "siguiente": "Esperar respuesta; confirmar elegibilidad, alcance, condiciones y costos de entrega.",
+      "siguiente": "Revisar elegibilidad y requisitos del formulario; la respuesta no es adjudicación.",
       "url": "https://jlcpcb.com/cooperation"
     },
     {
@@ -226,11 +226,12 @@
       "fecha": "2026-12-01",
       "fondo": "CFH Foundation",
       "proyecto": "ECOGUÍA",
-      "estado": "Borrador",
+      "estado": "En preparación; no radicada",
       "canal": "Portal",
-      "monto": "USD 40.000 preliminares",
+      "monto": "Por recalcular según presupuesto operativo y alcance elegible",
       "resumen": "Escuela rural de agroecología, alimentación y biodiversidad.",
-      "siguiente": "Validar beneficiarios, presupuesto y sitio antes de radicar."
+      "siguiente": "Verificar presupuesto, alcance y acceso; cierre oficial de la nota conceptual el 22/12/2026.",
+      "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6"
     },
     {
       "id": "EF-2026-MOZILLA",
@@ -242,6 +243,30 @@
       "monto": "USD 25.000 presupuesto de proyecto",
       "resumen": "Investigación de IA local segura con baja conectividad.",
       "siguiente": "Verificar disponibilidad personal y requisitos."
+    },
+    {
+      "id": "EF-2026-1206-SLICE",
+      "fecha": "2026-12-06",
+      "fondo": "Slice Engineering",
+      "proyecto": "ECOBIONICA",
+      "estado": "Postulación radicada; recepción confirmada por portal",
+      "canal": "Formulario oficial",
+      "monto": "1 kit de extrusión o crédito equivalente en productos; sin valoración confirmada",
+      "resumen": "Solicitud en especie para formación y pruebas de impresión no clínicas en Colombia.",
+      "siguiente": "Esperar evaluación; sin aprobación ni entrega a la fecha.",
+      "url": "https://support.sliceengineering.com/portal/en/kb/articles/article-23-2-2024"
+    },
+    {
+      "id": "EF-2026-1205-SNAPMAKER",
+      "fecha": "2026-12-05",
+      "fondo": "Snapmaker Innovation Fund",
+      "proyecto": "ECOBIONICA",
+      "estado": "Propuesta publicada en el foro del programa; sin adjudicación verificada",
+      "canal": "Foro oficial",
+      "monto": "Equipo solicitado; sin valoración ni entrega confirmadas",
+      "resumen": "Concepto de laboratorio de tecnología asistiva circular en Colombia.",
+      "siguiente": "Verificar evaluación y condiciones; no duplicar.",
+      "url": "https://forum.snapmaker.com/t/ecobionica-u1-circular-assistive-technology-lab-colombia/44726"
     }
   ]
 }
