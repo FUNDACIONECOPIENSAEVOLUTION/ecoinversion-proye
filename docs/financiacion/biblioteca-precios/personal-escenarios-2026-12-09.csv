@@ -1,0 +1,10 @@
+codigo,cargo,unidad,salario_base_COP,FX_ilustrativo,salario_base_USD,estado
+RH-001,Director de proyecto,mes,8000000,4000,2000,Escenario no cotizado
+RH-002,Ingeniero senior,mes,7000000,4000,1750,Escenario no cotizado
+RH-003,Ingeniero de desarrollo,mes,6000000,4000,1500,Escenario no cotizado
+RH-004,Tecnico especializado,mes,5000000,4000,1250,Escenario no cotizado
+RH-005,Auxiliar operativo,mes,2500000,4000,625,Escenario no cotizado
+RH-006,Profesional administrativo,mes,4500000,4000,1125,Escenario no cotizado
+RH-007,Investigador especializado,mes,8000000,4000,2000,Escenario no cotizado
+RH-008,Profesional SST,mes,5000000,4000,1250,Escenario no cotizado
+RH-009,Contador,mes,5000000,4000,1250,Escenario no cotizado
