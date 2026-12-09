@@ -1,0 +1,7 @@
+codigo,equipo,unidad,moneda,precio_base,precio_con_recargo,mercado,fuente,fecha,estado,justificacion
+COM-101,Starlink Mini,kit,USD,149,,EEUU,https://starlink.com/mini-product-us/,2026-12-09,Desde; no incluye servicio,Enlace satelital de respaldo
+COM-102,Ubiquiti U6 Mesh,unidad,USD,179,197,EEUU,https://store.ui.com/us/en/category/wifi-flagship/products/u6-mesh,2026-12-09,Precio publicado,Red local exterior
+COM-103,Ubiquiti U6 Mesh Pro,unidad,USD,199,219,EEUU,https://store.ui.com/us/en/category/all-wifi/products/u6-mesh-pro,2026-12-09,Precio publicado,Red local de campo
+COM-104,Ubiquiti U6 Lite,unidad,USD,99,,EEUU,https://store.ui.com/us/en/products/u6-lite,2026-12-09,Sin fecha de reposicion,Red interior
+COM-105,Adaptador UniFi PoE 15W,unidad,USD,8,,EEUU,https://store.ui.com/us/en/products/u6-lite,2026-12-09,Precio publicado; verificar compatibilidad,Alimentacion de puntos de acceso
+COM-106,Protector sobretension Ethernet exterior,unidad,USD,12.50,,EEUU,https://store.ui.com/us/en/category/wifi-flagship/products/u6-mesh,2026-12-09,Precio publicado,Proteccion electrica
