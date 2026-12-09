@@ -1,0 +1,5 @@
+codigo,equipo,unidad,precio_usd,fuente,fecha_consulta,estado,justificacion
+ROB-101,Unitree Go2 Air,unidad,1600,https://www.unitree.com/go2/,2026-12-09,precio publicado sin impuestos ni flete,Formacion y evaluacion de movilidad
+ROB-102,Unitree Go2 Pro,unidad,2800,https://www.unitree.com/go2/,2026-12-09,precio publicado sin impuestos ni flete,Evaluacion de movilidad y percepcion
+ROB-103,Unitree Go2 X,unidad,4500,https://www.unitree.com/go2/,2026-12-09,precio publicado sin impuestos ni flete,Evaluacion de inspeccion civil
+ROB-104,BlueROV2,unidad,5200,https://bluerobotics.com/store/rov/bluerov2/,2026-12-09,precio base desde; configuracion pendiente,Investigacion e inspeccion subacuatica
