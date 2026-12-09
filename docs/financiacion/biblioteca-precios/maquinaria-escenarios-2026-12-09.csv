@@ -1,0 +1,11 @@
+codigo,equipo,unidad,usd_min,usd_max,justificacion,estado
+MAQ-101,Excavadora hidráulica 20 t,unidad,100000,180000,Movimiento de tierras,Estimacion orientativa no verificada; solicitar cotizaciones
+MAQ-102,Retroexcavadora,unidad,70000,120000,Excavación y carga,Estimacion orientativa no verificada; solicitar cotizaciones
+MAQ-103,Minicargador,unidad,35000,65000,Manipulación de materiales,Estimacion orientativa no verificada; solicitar cotizaciones
+MAQ-104,Montacargas 3 t,unidad,18000,35000,Logística interna,Estimacion orientativa no verificada; solicitar cotizaciones
+MAQ-105,Volqueta 15 m3,unidad,85000,150000,Transporte de materiales,Estimacion orientativa no verificada; solicitar cotizaciones
+MAQ-106,Compactador vibratorio,unidad,45000,100000,Compactación,Estimacion orientativa no verificada; solicitar cotizaciones
+MAQ-107,Trituradora móvil RCD,unidad,60000,180000,Procesamiento de escombros,Estimacion orientativa no verificada; solicitar cotizaciones
+MAQ-108,Criba vibratoria,unidad,15000,60000,Clasificación granulométrica,Estimacion orientativa no verificada; solicitar cotizaciones
+MAQ-109,Báscula camionera,unidad,15000,40000,Control de masa,Estimacion orientativa no verificada; solicitar cotizaciones
+MAQ-110,Sistema de supresión de polvo,unidad,5000,25000,Control ambiental,Estimacion orientativa no verificada; solicitar cotizaciones
