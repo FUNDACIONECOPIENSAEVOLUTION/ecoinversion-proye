@@ -1,0 +1,6 @@
+codigo,equipo,precio_original_COP,tasa_escenario_COP_USD,precio_USD_estimado,fuente,fecha_consulta,estado
+VEH-101,Toyota Hilux chasis,176900000,4000,44225.00,https://www.sales.toyota.com.co/,2026-12-09,Referencia publicada; vigencia y cotizacion pendientes; tasa ilustrativa no TRM
+VEH-102,Toyota Hilux doble cabina,196500000,4000,49125.00,https://www.sales.toyota.com.co/,2026-12-09,Referencia publicada; vigencia y cotizacion pendientes; tasa ilustrativa no TRM
+VEH-103,Toyota Land Cruiser 79,259700000,4000,64925.00,https://www.sales.toyota.com.co/,2026-12-09,Referencia publicada; vigencia y cotizacion pendientes; tasa ilustrativa no TRM
+VEH-104,Renault Master chasis,164990000,4000,41247.50,https://empresas.renault.com.co/gama/master/motor.html,2026-12-09,Referencia publicada; vigencia y cotizacion pendientes; tasa ilustrativa no TRM
+VEH-105,Renault Master furgon,197990000,4000,49497.50,https://empresas.renault.com.co/gama/master/motor.html,2026-12-09,Referencia publicada; vigencia y cotizacion pendientes; tasa ilustrativa no TRM
