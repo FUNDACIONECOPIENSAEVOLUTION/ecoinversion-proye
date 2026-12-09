@@ -1,0 +1,15 @@
+codigo,proyecto_candidato,equipo,unidad,usd_min,usd_max,estado
+AGR-101,miel,Colmena completa,unidad,100,300,Hipotesis no cotizada; alcance y proveedor pendientes
+AGR-102,miel,Extractor centrífugo de miel,unidad,500,3000,Hipotesis no cotizada; alcance y proveedor pendientes
+AGR-103,miel,Tanque de maduración inoxidable,unidad,300,1500,Hipotesis no cotizada; alcance y proveedor pendientes
+AGR-104,miel,Desoperculadora,unidad,300,2500,Hipotesis no cotizada; alcance y proveedor pendientes
+AGR-105,miel,Traje apícola completo,unidad,60,180,Hipotesis no cotizada; alcance y proveedor pendientes
+AGR-106,miel,Refractómetro,unidad,30,200,Hipotesis no cotizada; alcance y proveedor pendientes
+AGR-107,miel,Envasadora semiautomática,unidad,1000,6000,Hipotesis no cotizada; alcance y proveedor pendientes
+AGR-108,gestion-ambiental,Estación meteorológica,unidad,300,2500,Hipotesis no cotizada; alcance y proveedor pendientes
+AGR-109,organicos,Sensores de humedad y temperatura,unidad,50,300,Hipotesis no cotizada; alcance y proveedor pendientes
+AGR-110,organicos,Sistema de riego por goteo,hectarea,1500,6000,Hipotesis no cotizada; alcance y proveedor pendientes
+AGR-111,organicos,Motocultor,unidad,1000,4000,Hipotesis no cotizada; alcance y proveedor pendientes
+AGR-112,organicos,Invernadero,m2,20,80,Hipotesis no cotizada; alcance y proveedor pendientes
+AGR-113,organicos,Analizador portátil de suelo,unidad,200,2000,Hipotesis no cotizada; alcance y proveedor pendientes
+AGR-114,miel,Deshumidificador de sala,unidad,300,1500,Hipotesis no cotizada; alcance y proveedor pendientes
