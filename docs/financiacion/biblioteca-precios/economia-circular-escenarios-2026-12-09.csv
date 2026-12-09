@@ -1,0 +1,13 @@
+codigo,proyecto,equipo,unidad,usd_min,usd_max,justificacion,estado
+CIR-101,PET,Trituradora de plástico,unidad,5000,25000,Reducción de tamaño,Hipotesis de planificacion sin cotizacion; capacidad y proveedor pendientes
+CIR-102,PET,Lavado y secado,unidad,15000,80000,Preparación de escamas,Hipotesis de planificacion sin cotizacion; capacidad y proveedor pendientes
+CIR-103,PET,Extrusora de filamento,unidad,5000,30000,Materia prima impresión 3D,Hipotesis de planificacion sin cotizacion; capacidad y proveedor pendientes
+CIR-104,llantas,Trituradora de neumáticos,unidad,40000,180000,Reducción de tamaño,Hipotesis de planificacion sin cotizacion; capacidad y proveedor pendientes
+CIR-105,llantas,Separación magnética y cribado,unidad,10000,50000,Recuperación de acero y caucho,Hipotesis de planificacion sin cotizacion; capacidad y proveedor pendientes
+CIR-106,aceites,Filtración y deshidratación,unidad,8000,40000,Pretratamiento según tipo de aceite,Hipotesis de planificacion sin cotizacion; capacidad y proveedor pendientes
+CIR-107,raee,Banco de desmontaje con extracción,unidad,3000,15000,Desmontaje seguro,Hipotesis de planificacion sin cotizacion; capacidad y proveedor pendientes
+CIR-108,raee,Separación mecánica,unidad,15000,80000,Clasificación de fracciones,Hipotesis de planificacion sin cotizacion; capacidad y proveedor pendientes
+CIR-109,organicos,Trituradora de orgánicos,unidad,3000,20000,Preparación para compostaje,Hipotesis de planificacion sin cotizacion; capacidad y proveedor pendientes
+CIR-110,organicos,Volteadora de compost,unidad,15000,80000,Aireación,Hipotesis de planificacion sin cotizacion; capacidad y proveedor pendientes
+CIR-111,mellis,Prensa de bloques,unidad,5000,25000,Fabricación de bloques,Hipotesis de planificacion sin cotizacion; capacidad y proveedor pendientes
+CIR-112,vivienda,Mezcladora industrial,unidad,5000,30000,Preparación de mezclas,Hipotesis de planificacion sin cotizacion; capacidad y proveedor pendientes
