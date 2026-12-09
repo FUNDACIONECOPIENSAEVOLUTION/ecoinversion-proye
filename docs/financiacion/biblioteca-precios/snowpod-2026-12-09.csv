@@ -1,0 +1,10 @@
+codigo,concepto,unidad,usd_unitario,estado,fuente
+MET-201,SnowPod lanzamiento,unidad,5299,Precio anunciado crowdfunding,https://snowx.com/en-US/snowpod
+MET-202,SnowPod NitroPod lanzamiento,conjunto,5899,Precio anunciado crowdfunding,https://snowx.com/en-US/snowpod
+MET-203,SnowPod NitroPod precio regular,conjunto,9999,MSRP anunciado no cotizacion,https://snowx.com/en-US/snowpod
+MET-204,Consumibles iniciales,lote,2000,Provision no cotizada,
+MET-205,Seguridad ventilacion y evaluacion polvo metalico,lote,3500,Provision no cotizada,
+MET-206,Capacitacion y puesta en marcha,servicio,1500,Provision no cotizada,
+MET-207,Repuestos y mantenimiento inicial,lote,1500,Provision no cotizada,
+MET-208,Flete nacionalizacion e impuestos,provision,3500,Provision no cotizada,
+MET-209,Ensayos y metrologia,lote,2000,Provision no cotizada,
