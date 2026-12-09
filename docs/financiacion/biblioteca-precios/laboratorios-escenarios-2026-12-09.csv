@@ -1,0 +1,13 @@
+codigo,equipo,unidad,usd_min,usd_max,justificacion,estado
+LAB-101,Máquina universal de ensayos 100 kN,unidad,15000,60000,Tracción y compresión,Hipotesis no cotizada; especificacion y proveedor pendientes
+LAB-102,Prensa de compresión para concreto,unidad,8000,30000,Resistencia de bloques,Hipotesis no cotizada; especificacion y proveedor pendientes
+LAB-103,Durómetro Shore A/D,unidad,100,800,Dureza de polímeros,Hipotesis no cotizada; especificacion y proveedor pendientes
+LAB-104,Durómetro Rockwell,unidad,2000,10000,Dureza metálica,Hipotesis no cotizada; especificacion y proveedor pendientes
+LAB-105,Microscopio óptico digital,unidad,500,5000,Inspección superficial,Hipotesis no cotizada; especificacion y proveedor pendientes
+LAB-106,Cámara climática,unidad,8000,35000,Envejecimiento ambiental,Hipotesis no cotizada; especificacion y proveedor pendientes
+LAB-107,Equipo de fatiga,unidad,20000,80000,Cargas cíclicas,Hipotesis no cotizada; especificacion y proveedor pendientes
+LAB-108,Rugosímetro,unidad,1000,6000,Acabado superficial,Hipotesis no cotizada; especificacion y proveedor pendientes
+LAB-109,Horno de laboratorio,unidad,2000,12000,Tratamiento térmico,Hipotesis no cotizada; especificacion y proveedor pendientes
+LAB-110,Balanza analítica,unidad,500,3000,Medición de masa,Hipotesis no cotizada; especificacion y proveedor pendientes
+LAB-111,Equipo de impacto Charpy,unidad,5000,25000,Tenacidad,Hipotesis no cotizada; especificacion y proveedor pendientes
+LAB-112,Máquina de medición por coordenadas,unidad,20000,80000,Metrología dimensional,Hipotesis no cotizada; especificacion y proveedor pendientes
