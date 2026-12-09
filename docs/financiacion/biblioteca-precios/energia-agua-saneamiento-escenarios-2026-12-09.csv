@@ -1,0 +1,13 @@
+codigo,equipo,unidad,usd_min,usd_max,justificacion,estado
+ENE-101,Panel fotovoltaico 550 W,unidad,120,250,Generación solar,Estimacion no verificada; dimensionamiento y cotizacion pendientes
+ENE-102,Inversor híbrido 12 kW,unidad,1800,4500,Conversión y respaldo,Estimacion no verificada; dimensionamiento y cotizacion pendientes
+ENE-103,Batería LiFePO4 14 kWh,unidad,3000,6500,Almacenamiento,Estimacion no verificada; dimensionamiento y cotizacion pendientes
+ENE-104,Protecciones y montaje solar,kWp,250,700,Instalación eléctrica,Estimacion no verificada; dimensionamiento y cotizacion pendientes
+ENE-105,Generador respaldo 30 kVA,unidad,8000,20000,Continuidad operativa,Estimacion no verificada; dimensionamiento y cotizacion pendientes
+AGU-101,Tanque agua 10000 litros,unidad,1000,3500,Reserva hídrica,Estimacion no verificada; dimensionamiento y cotizacion pendientes
+AGU-102,Captación lluvia y filtración inicial,sistema,1500,6000,Uso no potable,Estimacion no verificada; dimensionamiento y cotizacion pendientes
+AGU-103,Bombeo solar,sistema,1000,5000,Distribución,Estimacion no verificada; dimensionamiento y cotizacion pendientes
+AGU-104,Potabilización compacta,sistema,3000,15000,Tratamiento sujeto a análisis,Estimacion no verificada; dimensionamiento y cotizacion pendientes
+AGU-105,Planta aguas residuales domésticas,sistema,8000,40000,Saneamiento,Estimacion no verificada; dimensionamiento y cotizacion pendientes
+AGU-106,Tratamiento efluentes industriales,sistema,20000,100000,Según caracterización,Estimacion no verificada; dimensionamiento y cotizacion pendientes
+AGU-107,Medición de consumo y fugas,sistema,500,3000,Control operativo,Estimacion no verificada; dimensionamiento y cotizacion pendientes
