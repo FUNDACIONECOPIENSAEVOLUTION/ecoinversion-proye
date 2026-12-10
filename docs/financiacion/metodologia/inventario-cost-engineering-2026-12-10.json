@@ -1,0 +1,296 @@
+{
+  "version": "1.0",
+  "fecha": "2026-12-10",
+  "catalogo_sha": "504fc7aa79d04d2c15646d1ef02420ef3192d31f",
+  "nota": "Inventario de alcance público; estado presupuestario no certificado. No sustituye auditoría de expedientes.",
+  "proyectos": [
+    {
+      "id": "eco-med-ai",
+      "programa": "salud",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/eco-med-ai.md",
+      "entregable": "Prueba de sincronización de modelos; protocolo versionado; estación IA; simulación de anotaciones AR; piloto controlado y validación independiente.",
+      "necesidades": "GPU, móviles, sensores, radio/pasarelas, desarrollo, personal clínico, simuladores, ética y seguridad."
+    },
+    {
+      "id": "ecobionica",
+      "programa": "salud",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/ecobionica.md",
+      "entregable": "Diseño, prototipos de banco, validación de materiales y alianzas de rehabilitación.",
+      "necesidades": "Impresoras, escáner, GPU, materiales, equipos PET y profesionales."
+    },
+    {
+      "id": "liber-anatomiae",
+      "programa": "salud",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/liber-anatomiae.md",
+      "entregable": "Biblioteca de modelos revisados, lecciones y evaluación educativa.",
+      "necesidades": "Modelado, licencias anatómicas, revisión docente, dispositivos AR."
+    },
+    {
+      "id": "mahro",
+      "programa": "riesgo",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/mahro.md",
+      "entregable": "Validación del modelo mediante casos y ejercicios; tablero, directorios, planes y recuperación.",
+      "necesidades": "Investigación, equipo interdisciplinario, pruebas empresariales y seguridad de datos."
+    },
+    {
+      "id": "sci",
+      "programa": "riesgo",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/sci.md",
+      "entregable": "Tablero SCI, formatos, ejercicios de escritorio, interoperabilidad y uso offline.",
+      "necesidades": "Desarrollo, simulación, instructores y comunicaciones."
+    },
+    {
+      "id": "rescate",
+      "programa": "riesgo",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/rescate.md",
+      "entregable": "Simuladores, guías revisadas por instructores, ejercicios y evaluación de conectividad.",
+      "necesidades": "Simuladores, equipos de comunicación, capacitación, EPP y aliados."
+    },
+    {
+      "id": "sieviv",
+      "programa": "riesgo",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/sieviv.md",
+      "entregable": "Formularios offline, mapas, reportes y flujo de revisión técnica.",
+      "necesidades": "Ingeniería estructural, georreferenciación, pruebas y equipos de campo."
+    },
+    {
+      "id": "prevencion-riesgo",
+      "programa": "riesgo",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/prevencion-riesgo.md",
+      "entregable": "Diagnóstico participativo, simulacros, indicadores, tablero territorial y alertas con autoridad competente.",
+      "necesidades": "Sensores, mapas, capacitación y alianzas municipales."
+    },
+    {
+      "id": "ecoagent",
+      "programa": "ia",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/ecoagent.md",
+      "entregable": "Motor de navegación, formularios, pruebas de seguridad, trazabilidad e interoperabilidad.",
+      "necesidades": "Desarrollo, pruebas multiplataforma, infraestructura y documentación."
+    },
+    {
+      "id": "ecoblend",
+      "programa": "ia",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/ecoblend.md",
+      "entregable": "Conector, generador de modelos, visor y formatos interoperables.",
+      "necesidades": "GPU, desarrollo CAD, pruebas y activos con licencia."
+    },
+    {
+      "id": "ecomobile",
+      "programa": "ia",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/ecomobile.md",
+      "entregable": "Prototipo en dispositivo compatible o emulador, módulos IA y pruebas de seguridad.",
+      "necesidades": "Móviles de desarrollo, GPU, ingeniería y documentación."
+    },
+    {
+      "id": "conectividad",
+      "programa": "ia",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/conectividad.md",
+      "entregable": "Protocolo de paquetes, pruebas de red, evaluación de disponibilidad y mecanismos alternativos.",
+      "necesidades": "Módulos radio, pasarelas, instrumentación, energía de respaldo y permisos."
+    },
+    {
+      "id": "ecoajedrez",
+      "programa": "educacion",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/ecoajedrez.md",
+      "entregable": "Pruebas móviles, accesibilidad, modelos originales, multijugador y distribución.",
+      "necesidades": "Arte 3D, programación, dispositivos, licencias y pruebas."
+    },
+    {
+      "id": "3line-ar",
+      "programa": "educacion",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/3line-ar.md",
+      "entregable": "Pruebas físicas, estabilidad de salas, accesibilidad, publicación responsable.",
+      "necesidades": "Arte, desarrollo, pruebas Android y backend."
+    },
+    {
+      "id": "aula-virtual",
+      "programa": "educacion",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/aula-virtual.md",
+      "entregable": "Cursos piloto, módulos accesibles, seguimiento y formación docente.",
+      "necesidades": "Diseño instruccional, contenidos, alojamiento, equipos y evaluación."
+    },
+    {
+      "id": "libros-interactivos",
+      "programa": "educacion",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/libros-interactivos.md",
+      "entregable": "Ediciones piloto accesibles, recursos multimedia y plantillas.",
+      "necesidades": "Edición, derechos, ilustración, programación y distribución."
+    },
+    {
+      "id": "ecorecycle",
+      "programa": "ambiente",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/ecorecycle.md",
+      "entregable": "Caracterización, pilotos de separación y transformación, trazabilidad y educación.",
+      "necesidades": "Equipos, logística, laboratorio, EPP y permisos por material."
+    },
+    {
+      "id": "ecobeneficios",
+      "programa": "ambiente",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/ecobeneficios.md",
+      "entregable": "Catálogo normativo validado, simuladores, trazabilidad y pilotos de canje.",
+      "necesidades": "Asesoría jurídica, software, educación y acuerdos comerciales."
+    },
+    {
+      "id": "recicle-cost",
+      "programa": "ambiente",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/recicle-cost.md",
+      "entregable": "Modelo de costos contrastado, simulaciones y pruebas con datos operativos autorizados.",
+      "necesidades": "Datos, desarrollo, evaluación económica y formación."
+    },
+    {
+      "id": "pet",
+      "programa": "ambiente",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/pet.md",
+      "entregable": "Piloto de materiales, pruebas de calidad y evaluación ambiental.",
+      "necesidades": "Trituración, lavado, extrusión, laboratorio, seguridad industrial."
+    },
+    {
+      "id": "rcd",
+      "programa": "ambiente",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/rcd.md",
+      "entregable": "Caracterización, mezclas experimentales, ensayos y diseño de productos.",
+      "necesidades": "Laboratorio, moldes, trituración, transporte, equipos y profesionales."
+    },
+    {
+      "id": "mellis",
+      "programa": "habitat",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/mellis.md",
+      "entregable": "Series de muestras, moldes piloto, ensayos y evaluación de fabricación.",
+      "necesidades": "Arcillas, laboratorio, moldes, maquinaria y diseño."
+    },
+    {
+      "id": "vivienda",
+      "programa": "habitat",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/vivienda.md",
+      "entregable": "Diseño piloto, planos, pruebas de materiales y estimación de ciclo de vida.",
+      "necesidades": "Arquitectura, ingeniería, ensayos, permisos y materiales."
+    },
+    {
+      "id": "vias",
+      "programa": "habitat",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/vias.md",
+      "entregable": "Estudio de alternativas, ensayos de laboratorio y tramo piloto autorizado.",
+      "necesidades": "Geotecnia, pavimentos, laboratorio, maquinaria y coordinación municipal."
+    },
+    {
+      "id": "energia",
+      "programa": "habitat",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/energia.md",
+      "entregable": "Diagnóstico, diseños técnicos y piloto sujeto a permisos.",
+      "necesidades": "Equipos solares, almacenamiento, medición, profesionales y mantenimiento."
+    },
+    {
+      "id": "ecoguia",
+      "programa": "rural",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/ecoguia.md",
+      "entregable": "Guías, capacitación, módulos demostrativos y validación agronómica.",
+      "necesidades": "Terreno piloto, equipos, agua, semillas, asistencia técnica y materiales."
+    },
+    {
+      "id": "ecocia",
+      "programa": "rural",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/ecocia.md",
+      "entregable": "Modelo de operación, pruebas de mercado, trazabilidad y piloto de transformación.",
+      "necesidades": "Equipos, infraestructura, permisos sanitarios y logística."
+    },
+    {
+      "id": "miel",
+      "programa": "rural",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/miel.md",
+      "entregable": "Unidades demostrativas, formación, seguimiento de polinizadores y comercialización responsable.",
+      "necesidades": "Colmenas, protección, asistencia técnica y recursos educativos."
+    },
+    {
+      "id": "centro-comunitario",
+      "programa": "social",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/centro-comunitario.md",
+      "entregable": "Plan de operación, equipamiento, cursos piloto y alianzas.",
+      "necesidades": "Alquiler, computadores, conectividad, instructores y mantenimiento."
+    },
+    {
+      "id": "servicios",
+      "programa": "social",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/servicios.md",
+      "entregable": "Portafolio de servicios, propuestas contractuales y documentación de experiencia.",
+      "necesidades": "Equipo técnico, herramientas, certificaciones y operación."
+    },
+    {
+      "id": "reciclables",
+      "programa": "ambiente",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/reciclables.md",
+      "entregable": "Piloto de rutas selectivas, balance de materiales, trazabilidad y formación.",
+      "necesidades": "Equipos de clasificación, pesaje, EPP y logística; verificar condiciones de operación."
+    },
+    {
+      "id": "organicos",
+      "programa": "ambiente",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/organicos.md",
+      "entregable": "Demostradores, evaluación de calidad y protocolo de operación.",
+      "necesidades": "Área autorizada, insumos, monitoreo, equipos y bioseguridad."
+    },
+    {
+      "id": "aceites",
+      "programa": "ambiente",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/aceites.md",
+      "entregable": "Piloto de segregación y cadena de custodia con gestores autorizados.",
+      "necesidades": "Contenedores compatibles, prevención de derrames, transporte y acuerdos."
+    },
+    {
+      "id": "llantas",
+      "programa": "ambiente",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/llantas.md",
+      "entregable": "Rutas autorizadas y ensayos de productos secundarios.",
+      "necesidades": "Alianzas posconsumo, equipos, almacenamiento, seguridad y laboratorio."
+    },
+    {
+      "id": "raee",
+      "programa": "ambiente",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/raee.md",
+      "entregable": "Inventario, logística diferenciada y trazabilidad.",
+      "necesidades": "Acuerdos, protección de datos, seguridad eléctrica y manejo autorizado."
+    },
+    {
+      "id": "gestion-ambiental",
+      "programa": "ambiental",
+      "estado_presupuesto": "pendiente de auditoría",
+      "expediente_central": "docs/financiacion/individuales/gestion-ambiental.md",
+      "entregable": "Diagnóstico territorial, piloto de restauración y seguimiento de indicadores.",
+      "necesidades": "Predios o acuerdos, línea base, profesionales, permisos y participación comunitaria."
+    }
+  ]
+}
